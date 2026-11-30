@@ -1,0 +1,27 @@
+# Environment files
+.env
+**/.env
+*.env
+!**/.env.example
+!.env.example
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+**/.venv/
+.pytest_cache/
+
+# Node
+node_modules/
+frontend/dist/
+
+# Storage
+storage/*
+!storage/.gitkeep
+backend/storage/
+
+# Other
+*.db
+.ipynb_checkpoints/
+.DS_Store

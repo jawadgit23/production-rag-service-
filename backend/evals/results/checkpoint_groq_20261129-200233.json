@@ -1,0 +1,3866 @@
+{
+ "configs": [
+  {
+   "config": {
+    "name": "A_500_75",
+    "chunk_size": 500,
+    "overlap": 75
+   },
+   "chunks": 19,
+   "ingest_seconds": 9.34,
+   "retrieval_latency_ms_p50": 17.73,
+   "per_question": [
+    {
+     "id": "q01",
+     "type": "direct",
+     "answerable": true,
+     "top1": 0.44880088333643153,
+     "retrieved": [
+      {
+       "file": "rag_fundamentals.pdf",
+       "score": 0.449
+      },
+      {
+       "file": "llm_prompting.docx",
+       "score": 0.133
+      },
+      {
+       "file": "vector_databases.docx",
+       "score": 0.12
+      },
+      {
+       "file": "langgraph_notes.docx",
+       "score": 0.093
+      },
+      {
+       "file": "vector_databases.docx",
+       "score": 0.092
+      }
+     ],
+     "hit@1": 1.0,
+     "recall@1": 1.0,
+     "hit@3": 1.0,
+     "recall@3": 1.0,
+     "hit@5": 1.0,
+     "recall@5": 1.0,
+     "rr": 1.0
+    },
+    {
+     "id": "q02",
+     "type": "direct",
+     "answerable": true,
+     "top1": 0.434288417604215,
+     "retrieved": [
+      {
+       "file": "embeddings_and_vectors.pdf",
+       "score": 0.434
+      },
+      {
+       "file": "chunking_guide.docx",
+       "score": 0.379
+      },
+      {
+       "file": "legacy_chunking_notes.pdf",
+       "score": 0.306
+      },
+      {
+       "file": "evaluation_metrics.pdf",
+       "score": 0.229
+      },
+      {
+       "file": "chunking_guide.docx",
+       "score": 0.223
+      }
+     ],
+     "hit@1": 1.0,
+     "recall@1": 1.0,
+     "hit@3": 1.0,
+     "recall@3": 1.0,
+     "hit@5": 1.0,
+     "recall@5": 1.0,
+     "rr": 1.0
+    },
+    {
+     "id": "q03",
+     "type": "direct",
+     "answerable": true,
+     "top1": 0.5586212402807273,
+     "retrieved": [
+      {
+       "file": "vector_databases.docx",
+       "score": 0.559
+      },
+      {
+       "file": "python_basics.pdf",
+       "score": 0.212
+      },
+      {
+       "file": "fastapi_guide.pdf",
+       "score": 0.174
+      },
+      {
+       "file": "embeddings_and_vectors.pdf",
+       "score": 0.165
+      },
+      {
+       "file": "evaluation_metrics.pdf",
+       "score": 0.148
+      }
+     ],
+     "hit@1": 1.0,
+     "recall@1": 1.0,
+     "hit@3": 1.0,
+     "recall@3": 1.0,
+     "hit@5": 1.0,
+     "recall@5": 1.0,
+     "rr": 1.0
+    },
+    {
+     "id": "q04",
+     "type": "direct",
+     "answerable": true,
+     "top1": 0.5474615271121588,
+     "retrieved": [
+      {
+       "file": "vector_databases.docx",
+       "score": 0.547
+      },
+      {
+       "file": "vector_databases.docx",
+       "score": 0.374
+      },
+      {
+       "file": "evaluation_metrics.pdf",
+       "score": 0.358
+      },
+      {
+       "file": "embeddings_and_vectors.pdf",
+       "score": 0.286
+      },
+      {
+       "file": "langgraph_notes.docx",
+       "score": 0.215
+      }
+     ],
+     "hit@1": 1.0,
+     "recall@1": 1.0,
+     "hit@3": 1.0,
+     "recall@3": 1.0,
+     "hit@5": 1.0,
+     "recall@5": 1.0,
+     "rr": 1.0
+    },
+    {
+     "id": "q05",
+     "type": "direct",
+     "answerable": true,
+     "top1": 0.40521601588739337,
+     "retrieved": [
+      {
+       "file": "python_basics.pdf",
+       "score": 0.405
+      },
+      {
+       "file": "python_async.docx",
+       "score": 0.371
+      },
+      {
+       "file": "vector_databases.docx",
+       "score": 0.356
+      },
+      {
+       "file": "fastapi_guide.pdf",
+       "score": 0.317
+      },
+      {
+       "file": "python_async.docx",
+       "score": 0.299
+      }
+     ],
+     "hit@1": 1.0,
+     "recall@1": 1.0,
+     "hit@3": 1.0,
+     "recall@3": 1.0,
+     "hit@5": 1.0,
+     "recall@5": 1.0,
+     "rr": 1.0
+    },
+    {
+     "id": "q06",
+     "type": "direct",
+     "answerable": true,
+     "top1": 0.6619416973626173,
+     "retrieved": [
+      {
+       "file": "python_async.docx",
+       "score": 0.662
+      },
+      {
+       "file": "python_async.docx",
+       "score": 0.584
+      },
+      {
+       "file": "vector_databases.docx",
+       "score": 0.266
+      },
+      {
+       "file": "langgraph_notes.docx",
+       "score": 0.234
+      },
+      {
+       "file": "fastapi_guide.pdf",
+       "score": 0.226
+      }
+     ],
+     "hit@1": 0.0,
+     "recall@1": 0.0,
+     "hit@3": 1.0,
+     "recall@3": 1.0,
+     "hit@5": 1.0,
+     "recall@5": 1.0,
+     "rr": 0.5
+    },
+    {
+     "id": "q07",
+     "type": "direct",
+     "answerable": true,
+     "top1": 0.7215928263253995,
+     "retrieved": [
+      {
+       "file": "fastapi_guide.pdf",
+       "score": 0.722
+      },
+      {
+       "file": "vector_databases.docx",
+       "score": 0.371
+      },
+      {
+       "file": "langgraph_notes.docx",
+       "score": 0.337
+      },
+      {
+       "file": "python_async.docx",
+       "score": 0.32
+      },
+      {
+       "file": "vector_databases.docx",
+       "score": 0.278
+      }
+     ],
+     "hit@1": 1.0,
+     "recall@1": 1.0,
+     "hit@3": 1.0,
+     "recall@3": 1.0,
+     "hit@5": 1.0,
+     "recall@5": 1.0,
+     "rr": 1.0
+    },
+    {
+     "id": "q08",
+     "type": "direct",
+     "answerable": true,
+     "top1": 0.5159487733698294,
+     "retrieved": [
+      {
+       "file": "evaluation_metrics.pdf",
+       "score": 0.516
+      },
+      {
+       "file": "chunking_guide.docx",
+       "score": 0.43
+      },
+      {
+       "file": "chunking_guide.docx",
+       "score": 0.332
+      },
+      {
+       "file": "legacy_chunking_notes.pdf",
+       "score": 0.286
+      },
+      {
+       "file": "embeddings_and_vectors.pdf",
+       "score": 0.246
+      }
+     ],
+     "hit@1": 1.0,
+     "recall@1": 1.0,
+     "hit@3": 1.0,
+     "recall@3": 1.0,
+     "hit@5": 1.0,
+     "recall@5": 1.0,
+     "rr": 1.0
+    },
+    {
+     "id": "q09",
+     "type": "direct",
+     "answerable": true,
+     "top1": 0.627880792241669,
+     "retrieved": [
+      {
+       "file": "langgraph_notes.docx",
+       "score": 0.628
+      },
+      {
+       "file": "langgraph_notes.docx",
+       "score": 0.465
+      },
+      {
+       "file": "rag_fundamentals.pdf",
+       "score": 0.371
+      },
+      {
+       "file": "llm_prompting.docx",
+       "score": 0.36
+      },
+      {
+       "file": "evaluation_metrics.pdf",
+       "score": 0.274
+      }
+     ],
+     "hit@1": 1.0,
+     "recall@1": 1.0,
+     "hit@3": 1.0,
+     "recall@3": 1.0,
+     "hit@5": 1.0,
+     "recall@5": 1.0,
+     "rr": 1.0
+    },
+    {
+     "id": "q10",
+     "type": "direct",
+     "answerable": true,
+     "top1": 0.63653797401026,
+     "retrieved": [
+      {
+       "file": "llm_prompting.docx",
+       "score": 0.637
+      },
+      {
+       "file": "llm_prompting.docx",
+       "score": 0.313
+      },
+      {
+       "file": "evaluation_metrics.pdf",
+       "score": 0.227
+      },
+      {
+       "file": "legacy_chunking_notes.pdf",
+       "score": 0.165
+      },
+      {
+       "file": "chunking_guide.docx",
+       "score": 0.148
+      }
+     ],
+     "hit@1": 1.0,
+     "recall@1": 1.0,
+     "hit@3": 1.0,
+     "recall@3": 1.0,
+     "hit@5": 1.0,
+     "recall@5": 1.0,
+     "rr": 1.0
+    },
+    {
+     "id": "q11",
+     "type": "reworded",
+     "answerable": true,
+     "top1": 0.6211723550741609,
+     "retrieved": [
+      {
+       "file": "vector_databases.docx",
+       "score": 0.621
+      },
+      {
+       "file": "evaluation_metrics.pdf",
+       "score": 0.282
+      },
+      {
+       "file": "rag_fundamentals.pdf",
+       "score": 0.264
+      },
+      {
+       "file": "legacy_chunking_notes.pdf",
+       "score": 0.257
+      },
+      {
+       "file": "fastapi_guide.pdf",
+       "score": 0.246
+      }
+     ],
+     "hit@1": 1.0,
+     "recall@1": 1.0,
+     "hit@3": 1.0,
+     "recall@3": 1.0,
+     "hit@5": 1.0,
+     "recall@5": 1.0,
+     "rr": 1.0
+    },
+    {
+     "id": "q12",
+     "type": "reworded",
+     "answerable": true,
+     "top1": 0.44868811432030303,
+     "retrieved": [
+      {
+       "file": "embeddings_and_vectors.pdf",
+       "score": 0.449
+      },
+      {
+       "file": "rag_fundamentals.pdf",
+       "score": 0.299
+      },
+      {
+       "file": "python_basics.pdf",
+       "score": 0.298
+      },
+      {
+       "file": "legacy_chunking_notes.pdf",
+       "score": 0.247
+      },
+      {
+       "file": "agentic_ai_overview.pdf",
+       "score": 0.237
+      }
+     ],
+     "hit@1": 1.0,
+     "recall@1": 1.0,
+     "hit@3": 1.0,
+     "recall@3": 1.0,
+     "hit@5": 1.0,
+     "recall@5": 1.0,
+     "rr": 1.0
+    },
+    {
+     "id": "q13",
+     "type": "reworded",
+     "answerable": true,
+     "top1": 0.7638596702967012,
+     "retrieved": [
+      {
+       "file": "python_async.docx",
+       "score": 0.764
+      },
+      {
+       "file": "python_async.docx",
+       "score": 0.547
+      },
+      {
+       "file": "langgraph_notes.docx",
+       "score": 0.433
+      },
+      {
+       "file": "fastapi_guide.pdf",
+       "score": 0.34
+      },
+      {
+       "file": "chunking_guide.docx",
+       "score": 0.309
+      }
+     ],
+     "hit@1": 1.0,
+     "recall@1": 1.0,
+     "hit@3": 1.0,
+     "recall@3": 1.0,
+     "hit@5": 1.0,
+     "recall@5": 1.0,
+     "rr": 1.0
+    },
+    {
+     "id": "q14",
+     "type": "reworded",
+     "answerable": true,
+     "top1": 0.7340474158853965,
+     "retrieved": [
+      {
+       "file": "python_basics.pdf",
+       "score": 0.734
+      },
+      {
+       "file": "python_async.docx",
+       "score": 0.3
+      },
+      {
+       "file": "chunking_guide.docx",
+       "score": 0.283
+      },
+      {
+       "file": "fastapi_guide.pdf",
+       "score": 0.269
+      },
+      {
+       "file": "vector_databases.docx",
+       "score": 0.258
+      }
+     ],
+     "hit@1": 1.0,
+     "recall@1": 1.0,
+     "hit@3": 1.0,
+     "recall@3": 1.0,
+     "hit@5": 1.0,
+     "recall@5": 1.0,
+     "rr": 1.0
+    },
+    {
+     "id": "q15",
+     "type": "reworded",
+     "answerable": true,
+     "top1": 0.4328247983716895,
+     "retrieved": [
+      {
+       "file": "rag_fundamentals.pdf",
+       "score": 0.433
+      },
+      {
+       "file": "evaluation_metrics.pdf",
+       "score": 0.354
+      },
+      {
+       "file": "llm_prompting.docx",
+       "score": 0.313
+      },
+      {
+       "file": "embeddings_and_vectors.pdf",
+       "score": 0.311
+      },
+      {
+       "file": "llm_prompting.docx",
+       "score": 0.262
+      }
+     ],
+     "hit@1": 1.0,
+     "recall@1": 1.0,
+     "hit@3": 1.0,
+     "recall@3": 1.0,
+     "hit@5": 1.0,
+     "recall@5": 1.0,
+     "rr": 1.0
+    },
+    {
+     "id": "q16",
+     "type": "multi_part",
+     "answerable": true,
+     "top1": 0.5984896274739429,
+     "retrieved": [
+      {
+       "file": "langgraph_notes.docx",
+       "score": 0.598
+      },
+      {
+       "file": "chunking_guide.docx",
+       "score": 0.336
+      },
+      {
+       "file": "langgraph_notes.docx",
+       "score": 0.312
+      },
+      {
+       "file": "embeddings_and_vectors.pdf",
+       "score": 0.298
+      },
+      {
+       "file": "legacy_chunking_notes.pdf",
+       "score": 0.244
+      }
+     ],
+     "hit@1": 1.0,
+     "recall@1": 1.0,
+     "hit@3": 1.0,
+     "recall@3": 1.0,
+     "hit@5": 1.0,
+     "recall@5": 1.0,
+     "rr": 1.0
+    },
+    {
+     "id": "q17",
+     "type": "multi_part",
+     "answerable": true,
+     "top1": 0.6340365668874066,
+     "retrieved": [
+      {
+       "file": "evaluation_metrics.pdf",
+       "score": 0.634
+      },
+      {
+       "file": "chunking_guide.docx",
+       "score": 0.3
+      },
+      {
+       "file": "legacy_chunking_notes.pdf",
+       "score": 0.271
+      },
+      {
+       "file": "langgraph_notes.docx",
+       "score": 0.252
+      },
+      {
+       "file": "chunking_guide.docx",
+       "score": 0.228
+      }
+     ],
+     "hit@1": 1.0,
+     "recall@1": 1.0,
+     "hit@3": 1.0,
+     "recall@3": 1.0,
+     "hit@5": 1.0,
+     "recall@5": 1.0,
+     "rr": 1.0
+    },
+    {
+     "id": "q18",
+     "type": "multi_part",
+     "answerable": true,
+     "top1": 0.6608125051737739,
+     "retrieved": [
+      {
+       "file": "rag_fundamentals.pdf",
+       "score": 0.661
+      },
+      {
+       "file": "python_async.docx",
+       "score": 0.403
+      },
+      {
+       "file": "langgraph_notes.docx",
+       "score": 0.366
+      },
+      {
+       "file": "llm_prompting.docx",
+       "score": 0.359
+      },
+      {
+       "file": "chunking_guide.docx",
+       "score": 0.319
+      }
+     ],
+     "hit@1": 1.0,
+     "recall@1": 1.0,
+     "hit@3": 1.0,
+     "recall@3": 1.0,
+     "hit@5": 1.0,
+     "recall@5": 1.0,
+     "rr": 1.0
+    },
+    {
+     "id": "q19",
+     "type": "multi_part",
+     "answerable": true,
+     "top1": 0.7616676236460493,
+     "retrieved": [
+      {
+       "file": "llm_prompting.docx",
+       "score": 0.762
+      },
+      {
+       "file": "llm_prompting.docx",
+       "score": 0.32
+      },
+      {
+       "file": "langgraph_notes.docx",
+       "score": 0.283
+      },
+      {
+       "file": "llm_prompting.docx",
+       "score": 0.272
+      },
+      {
+       "file": "chunking_guide.docx",
+       "score": 0.226
+      }
+     ],
+     "hit@1": 1.0,
+     "recall@1": 1.0,
+     "hit@3": 1.0,
+     "recall@3": 1.0,
+     "hit@5": 1.0,
+     "recall@5": 1.0,
+     "rr": 1.0
+    },
+    {
+     "id": "q20",
+     "type": "multi_part",
+     "answerable": true,
+     "top1": 0.3100397516006865,
+     "retrieved": [
+      {
+       "file": "llm_prompting.docx",
+       "score": 0.31
+      },
+      {
+       "file": "legacy_chunking_notes.pdf",
+       "score": 0.307
+      },
+      {
+       "file": "vector_databases.docx",
+       "score": 0.274
+      },
+      {
+       "file": "rag_fundamentals.pdf",
+       "score": 0.267
+      },
+      {
+       "file": "python_basics.pdf",
+       "score": 0.266
+      }
+     ],
+     "hit@1": 0.0,
+     "recall@1": 0.0,
+     "hit@3": 0.0,
+     "recall@3": 0.0,
+     "hit@5": 0.0,
+     "recall@5": 0.0,
+     "rr": 0.0
+    },
+    {
+     "id": "q21",
+     "type": "unanswerable",
+     "answerable": false,
+     "top1": 0.06031182309454907,
+     "retrieved": [
+      {
+       "file": "langgraph_notes.docx",
+       "score": 0.06
+      },
+      {
+       "file": "chunking_guide.docx",
+       "score": 0.056
+      },
+      {
+       "file": "evaluation_metrics.pdf",
+       "score": 0.046
+      },
+      {
+       "file": "chunking_guide.docx",
+       "score": 0.038
+      },
+      {
+       "file": "langgraph_notes.docx",
+       "score": 0.038
+      }
+     ]
+    },
+    {
+     "id": "q22",
+     "type": "unanswerable",
+     "answerable": false,
+     "top1": 0.3297556247092622,
+     "retrieved": [
+      {
+       "file": "vector_databases.docx",
+       "score": 0.33
+      },
+      {
+       "file": "vector_databases.docx",
+       "score": 0.214
+      },
+      {
+       "file": "evaluation_metrics.pdf",
+       "score": 0.202
+      },
+      {
+       "file": "chunking_guide.docx",
+       "score": 0.136
+      },
+      {
+       "file": "fastapi_guide.pdf",
+       "score": 0.134
+      }
+     ]
+    },
+    {
+     "id": "q23",
+     "type": "unanswerable",
+     "answerable": false,
+     "top1": 0.15166374790298104,
+     "retrieved": [
+      {
+       "file": "llm_prompting.docx",
+       "score": 0.152
+      },
+      {
+       "file": "vector_databases.docx",
+       "score": 0.069
+      },
+      {
+       "file": "legacy_chunking_notes.pdf",
+       "score": 0.06
+      },
+      {
+       "file": "embeddings_and_vectors.pdf",
+       "score": 0.046
+      },
+      {
+       "file": "evaluation_metrics.pdf",
+       "score": 0.012
+      }
+     ]
+    },
+    {
+     "id": "q24",
+     "type": "unanswerable",
+     "answerable": false,
+     "top1": 0.2515913833261081,
+     "retrieved": [
+      {
+       "file": "vector_databases.docx",
+       "score": 0.252
+      },
+      {
+       "file": "python_async.docx",
+       "score": 0.2
+      },
+      {
+       "file": "legacy_chunking_notes.pdf",
+       "score": 0.198
+      },
+      {
+       "file": "chunking_guide.docx",
+       "score": 0.197
+      },
+      {
+       "file": "chunking_guide.docx",
+       "score": 0.194
+      }
+     ]
+    },
+    {
+     "id": "q25",
+     "type": "unanswerable",
+     "answerable": false,
+     "top1": 0.33319622437337115,
+     "retrieved": [
+      {
+       "file": "embeddings_and_vectors.pdf",
+       "score": 0.333
+      },
+      {
+       "file": "vector_databases.docx",
+       "score": 0.333
+      },
+      {
+       "file": "fastapi_guide.pdf",
+       "score": 0.325
+      },
+      {
+       "file": "rag_fundamentals.pdf",
+       "score": 0.248
+      },
+      {
+       "file": "chunking_guide.docx",
+       "score": 0.232
+      }
+     ]
+    },
+    {
+     "id": "q26",
+     "type": "contradictory",
+     "answerable": true,
+     "top1": 0.7300853731808701,
+     "retrieved": [
+      {
+       "file": "chunking_guide.docx",
+       "score": 0.73
+      },
+      {
+       "file": "chunking_guide.docx",
+       "score": 0.585
+      },
+      {
+       "file": "legacy_chunking_notes.pdf",
+       "score": 0.571
+      },
+      {
+       "file": "chunking_guide.docx",
+       "score": 0.386
+      },
+      {
+       "file": "langgraph_notes.docx",
+       "score": 0.328
+      }
+     ],
+     "hit@1": 1.0,
+     "recall@1": 0.5,
+     "hit@3": 1.0,
+     "recall@3": 1.0,
+     "hit@5": 1.0,
+     "recall@5": 1.0,
+     "rr": 1.0
+    },
+    {
+     "id": "q27",
+     "type": "multilingual",
+     "answerable": true,
+     "top1": 0.4294772124289173,
+     "retrieved": [
+      {
+       "file": "python_basics.pdf",
+       "score": 0.429
+      },
+      {
+       "file": "python_async.docx",
+       "score": 0.389
+      },
+      {
+       "file": "fastapi_guide.pdf",
+       "score": 0.376
+      },
+      {
+       "file": "vector_databases.docx",
+       "score": 0.372
+      },
+      {
+       "file": "python_async.docx",
+       "score": 0.334
+      }
+     ],
+     "hit@1": 1.0,
+     "recall@1": 1.0,
+     "hit@3": 1.0,
+     "recall@3": 1.0,
+     "hit@5": 1.0,
+     "recall@5": 1.0,
+     "rr": 1.0
+    },
+    {
+     "id": "q28",
+     "type": "multilingual",
+     "answerable": true,
+     "top1": 0.6429980123917051,
+     "retrieved": [
+      {
+       "file": "vector_databases.docx",
+       "score": 0.643
+      },
+      {
+       "file": "python_basics.pdf",
+       "score": 0.385
+      },
+      {
+       "file": "vector_databases.docx",
+       "score": 0.381
+      },
+      {
+       "file": "fastapi_guide.pdf",
+       "score": 0.375
+      },
+      {
+       "file": "rag_fundamentals.pdf",
+       "score": 0.298
+      }
+     ],
+     "hit@1": 1.0,
+     "recall@1": 1.0,
+     "hit@3": 1.0,
+     "recall@3": 1.0,
+     "hit@5": 1.0,
+     "recall@5": 1.0,
+     "rr": 1.0
+    },
+    {
+     "id": "q29",
+     "type": "multilingual",
+     "answerable": true,
+     "top1": 0.7208773018618255,
+     "retrieved": [
+      {
+       "file": "fastapi_guide.pdf",
+       "score": 0.721
+      },
+      {
+       "file": "vector_databases.docx",
+       "score": 0.4
+      },
+      {
+       "file": "langgraph_notes.docx",
+       "score": 0.347
+      },
+      {
+       "file": "python_async.docx",
+       "score": 0.324
+      },
+      {
+       "file": "legacy_chunking_notes.pdf",
+       "score": 0.245
+      }
+     ],
+     "hit@1": 1.0,
+     "recall@1": 1.0,
+     "hit@3": 1.0,
+     "recall@3": 1.0,
+     "hit@5": 1.0,
+     "recall@5": 1.0,
+     "rr": 1.0
+    }
+   ],
+   "threshold_sweep": [
+    {
+     "threshold": 0.1,
+     "answerable_pass_rate": 1.0,
+     "unanswerable_refuse_rate": 0.2,
+     "balanced_accuracy": 0.6
+    },
+    {
+     "threshold": 0.15,
+     "answerable_pass_rate": 1.0,
+     "unanswerable_refuse_rate": 0.2,
+     "balanced_accuracy": 0.6
+    },
+    {
+     "threshold": 0.2,
+     "answerable_pass_rate": 1.0,
+     "unanswerable_refuse_rate": 0.4,
+     "balanced_accuracy": 0.7
+    },
+    {
+     "threshold": 0.25,
+     "answerable_pass_rate": 1.0,
+     "unanswerable_refuse_rate": 0.4,
+     "balanced_accuracy": 0.7
+    },
+    {
+     "threshold": 0.3,
+     "answerable_pass_rate": 1.0,
+     "unanswerable_refuse_rate": 0.6,
+     "balanced_accuracy": 0.8
+    },
+    {
+     "threshold": 0.35,
+     "answerable_pass_rate": 0.958,
+     "unanswerable_refuse_rate": 1.0,
+     "balanced_accuracy": 0.979
+    },
+    {
+     "threshold": 0.4,
+     "answerable_pass_rate": 0.958,
+     "unanswerable_refuse_rate": 1.0,
+     "balanced_accuracy": 0.979
+    },
+    {
+     "threshold": 0.45,
+     "answerable_pass_rate": 0.708,
+     "unanswerable_refuse_rate": 1.0,
+     "balanced_accuracy": 0.854
+    },
+    {
+     "threshold": 0.5,
+     "answerable_pass_rate": 0.708,
+     "unanswerable_refuse_rate": 1.0,
+     "balanced_accuracy": 0.854
+    },
+    {
+     "threshold": 0.55,
+     "answerable_pass_rate": 0.625,
+     "unanswerable_refuse_rate": 1.0,
+     "balanced_accuracy": 0.812
+    },
+    {
+     "threshold": 0.6,
+     "answerable_pass_rate": 0.542,
+     "unanswerable_refuse_rate": 1.0,
+     "balanced_accuracy": 0.771
+    },
+    {
+     "threshold": 0.65,
+     "answerable_pass_rate": 0.333,
+     "unanswerable_refuse_rate": 1.0,
+     "balanced_accuracy": 0.667
+    },
+    {
+     "threshold": 0.7,
+     "answerable_pass_rate": 0.25,
+     "unanswerable_refuse_rate": 1.0,
+     "balanced_accuracy": 0.625
+    },
+    {
+     "threshold": 0.75,
+     "answerable_pass_rate": 0.083,
+     "unanswerable_refuse_rate": 1.0,
+     "balanced_accuracy": 0.542
+    },
+    {
+     "threshold": 0.8,
+     "answerable_pass_rate": 0.0,
+     "unanswerable_refuse_rate": 1.0,
+     "balanced_accuracy": 0.5
+    },
+    {
+     "threshold": 0.85,
+     "answerable_pass_rate": 0.0,
+     "unanswerable_refuse_rate": 1.0,
+     "balanced_accuracy": 0.5
+    },
+    {
+     "threshold": 0.9,
+     "answerable_pass_rate": 0.0,
+     "unanswerable_refuse_rate": 1.0,
+     "balanced_accuracy": 0.5
+    }
+   ],
+   "overall": {
+    "hit@1": 0.9167,
+    "hit@3": 0.9583,
+    "hit@5": 0.9583,
+    "recall@1": 0.8958,
+    "recall@3": 0.9583,
+    "recall@5": 0.9583,
+    "mrr": 0.9375
+   },
+   "by_type": {
+    "contradictory": {
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@5": 1.0,
+     "recall@1": 0.5,
+     "recall@3": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0
+    },
+    "direct": {
+     "hit@1": 0.9,
+     "hit@3": 1.0,
+     "hit@5": 1.0,
+     "recall@1": 0.9,
+     "recall@3": 1.0,
+     "recall@5": 1.0,
+     "mrr": 0.95
+    },
+    "multi_part": {
+     "hit@1": 0.8,
+     "hit@3": 0.8,
+     "hit@5": 0.8,
+     "recall@1": 0.8,
+     "recall@3": 0.8,
+     "recall@5": 0.8,
+     "mrr": 0.8
+    },
+    "multilingual": {
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@5": 1.0,
+     "recall@1": 1.0,
+     "recall@3": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0
+    },
+    "reworded": {
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@5": 1.0,
+     "recall@1": 1.0,
+     "recall@3": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0
+    }
+   }
+  },
+  {
+   "config": {
+    "name": "B_700_100",
+    "chunk_size": 700,
+    "overlap": 100
+   },
+   "chunks": 19,
+   "ingest_seconds": 2.38,
+   "retrieval_latency_ms_p50": 12.67,
+   "per_question": [
+    {
+     "id": "q01",
+     "type": "direct",
+     "answerable": true,
+     "top1": 0.44880088333643153,
+     "retrieved": [
+      {
+       "file": "rag_fundamentals.pdf",
+       "score": 0.449
+      },
+      {
+       "file": "llm_prompting.docx",
+       "score": 0.133
+      },
+      {
+       "file": "vector_databases.docx",
+       "score": 0.12
+      },
+      {
+       "file": "langgraph_notes.docx",
+       "score": 0.093
+      },
+      {
+       "file": "vector_databases.docx",
+       "score": 0.092
+      }
+     ],
+     "hit@1": 1.0,
+     "recall@1": 1.0,
+     "hit@3": 1.0,
+     "recall@3": 1.0,
+     "hit@5": 1.0,
+     "recall@5": 1.0,
+     "rr": 1.0
+    },
+    {
+     "id": "q02",
+     "type": "direct",
+     "answerable": true,
+     "top1": 0.434288417604215,
+     "retrieved": [
+      {
+       "file": "embeddings_and_vectors.pdf",
+       "score": 0.434
+      },
+      {
+       "file": "chunking_guide.docx",
+       "score": 0.379
+      },
+      {
+       "file": "legacy_chunking_notes.pdf",
+       "score": 0.306
+      },
+      {
+       "file": "evaluation_metrics.pdf",
+       "score": 0.229
+      },
+      {
+       "file": "chunking_guide.docx",
+       "score": 0.223
+      }
+     ],
+     "hit@1": 1.0,
+     "recall@1": 1.0,
+     "hit@3": 1.0,
+     "recall@3": 1.0,
+     "hit@5": 1.0,
+     "recall@5": 1.0,
+     "rr": 1.0
+    },
+    {
+     "id": "q03",
+     "type": "direct",
+     "answerable": true,
+     "top1": 0.5586212402807273,
+     "retrieved": [
+      {
+       "file": "vector_databases.docx",
+       "score": 0.559
+      },
+      {
+       "file": "python_basics.pdf",
+       "score": 0.212
+      },
+      {
+       "file": "fastapi_guide.pdf",
+       "score": 0.174
+      },
+      {
+       "file": "embeddings_and_vectors.pdf",
+       "score": 0.165
+      },
+      {
+       "file": "evaluation_metrics.pdf",
+       "score": 0.148
+      }
+     ],
+     "hit@1": 1.0,
+     "recall@1": 1.0,
+     "hit@3": 1.0,
+     "recall@3": 1.0,
+     "hit@5": 1.0,
+     "recall@5": 1.0,
+     "rr": 1.0
+    },
+    {
+     "id": "q04",
+     "type": "direct",
+     "answerable": true,
+     "top1": 0.5474615271121588,
+     "retrieved": [
+      {
+       "file": "vector_databases.docx",
+       "score": 0.547
+      },
+      {
+       "file": "vector_databases.docx",
+       "score": 0.374
+      },
+      {
+       "file": "evaluation_metrics.pdf",
+       "score": 0.358
+      },
+      {
+       "file": "embeddings_and_vectors.pdf",
+       "score": 0.286
+      },
+      {
+       "file": "langgraph_notes.docx",
+       "score": 0.215
+      }
+     ],
+     "hit@1": 1.0,
+     "recall@1": 1.0,
+     "hit@3": 1.0,
+     "recall@3": 1.0,
+     "hit@5": 1.0,
+     "recall@5": 1.0,
+     "rr": 1.0
+    },
+    {
+     "id": "q05",
+     "type": "direct",
+     "answerable": true,
+     "top1": 0.40521601588739337,
+     "retrieved": [
+      {
+       "file": "python_basics.pdf",
+       "score": 0.405
+      },
+      {
+       "file": "python_async.docx",
+       "score": 0.371
+      },
+      {
+       "file": "vector_databases.docx",
+       "score": 0.356
+      },
+      {
+       "file": "fastapi_guide.pdf",
+       "score": 0.317
+      },
+      {
+       "file": "python_async.docx",
+       "score": 0.299
+      }
+     ],
+     "hit@1": 1.0,
+     "recall@1": 1.0,
+     "hit@3": 1.0,
+     "recall@3": 1.0,
+     "hit@5": 1.0,
+     "recall@5": 1.0,
+     "rr": 1.0
+    },
+    {
+     "id": "q06",
+     "type": "direct",
+     "answerable": true,
+     "top1": 0.6619416973626173,
+     "retrieved": [
+      {
+       "file": "python_async.docx",
+       "score": 0.662
+      },
+      {
+       "file": "python_async.docx",
+       "score": 0.584
+      },
+      {
+       "file": "vector_databases.docx",
+       "score": 0.266
+      },
+      {
+       "file": "langgraph_notes.docx",
+       "score": 0.234
+      },
+      {
+       "file": "fastapi_guide.pdf",
+       "score": 0.226
+      }
+     ],
+     "hit@1": 0.0,
+     "recall@1": 0.0,
+     "hit@3": 1.0,
+     "recall@3": 1.0,
+     "hit@5": 1.0,
+     "recall@5": 1.0,
+     "rr": 0.5
+    },
+    {
+     "id": "q07",
+     "type": "direct",
+     "answerable": true,
+     "top1": 0.7215928263253995,
+     "retrieved": [
+      {
+       "file": "fastapi_guide.pdf",
+       "score": 0.722
+      },
+      {
+       "file": "vector_databases.docx",
+       "score": 0.371
+      },
+      {
+       "file": "langgraph_notes.docx",
+       "score": 0.337
+      },
+      {
+       "file": "python_async.docx",
+       "score": 0.32
+      },
+      {
+       "file": "vector_databases.docx",
+       "score": 0.278
+      }
+     ],
+     "hit@1": 1.0,
+     "recall@1": 1.0,
+     "hit@3": 1.0,
+     "recall@3": 1.0,
+     "hit@5": 1.0,
+     "recall@5": 1.0,
+     "rr": 1.0
+    },
+    {
+     "id": "q08",
+     "type": "direct",
+     "answerable": true,
+     "top1": 0.5159487733698294,
+     "retrieved": [
+      {
+       "file": "evaluation_metrics.pdf",
+       "score": 0.516
+      },
+      {
+       "file": "chunking_guide.docx",
+       "score": 0.43
+      },
+      {
+       "file": "chunking_guide.docx",
+       "score": 0.332
+      },
+      {
+       "file": "legacy_chunking_notes.pdf",
+       "score": 0.286
+      },
+      {
+       "file": "embeddings_and_vectors.pdf",
+       "score": 0.246
+      }
+     ],
+     "hit@1": 1.0,
+     "recall@1": 1.0,
+     "hit@3": 1.0,
+     "recall@3": 1.0,
+     "hit@5": 1.0,
+     "recall@5": 1.0,
+     "rr": 1.0
+    },
+    {
+     "id": "q09",
+     "type": "direct",
+     "answerable": true,
+     "top1": 0.627880792241669,
+     "retrieved": [
+      {
+       "file": "langgraph_notes.docx",
+       "score": 0.628
+      },
+      {
+       "file": "langgraph_notes.docx",
+       "score": 0.465
+      },
+      {
+       "file": "rag_fundamentals.pdf",
+       "score": 0.371
+      },
+      {
+       "file": "llm_prompting.docx",
+       "score": 0.36
+      },
+      {
+       "file": "evaluation_metrics.pdf",
+       "score": 0.274
+      }
+     ],
+     "hit@1": 1.0,
+     "recall@1": 1.0,
+     "hit@3": 1.0,
+     "recall@3": 1.0,
+     "hit@5": 1.0,
+     "recall@5": 1.0,
+     "rr": 1.0
+    },
+    {
+     "id": "q10",
+     "type": "direct",
+     "answerable": true,
+     "top1": 0.63653797401026,
+     "retrieved": [
+      {
+       "file": "llm_prompting.docx",
+       "score": 0.637
+      },
+      {
+       "file": "llm_prompting.docx",
+       "score": 0.313
+      },
+      {
+       "file": "evaluation_metrics.pdf",
+       "score": 0.227
+      },
+      {
+       "file": "legacy_chunking_notes.pdf",
+       "score": 0.165
+      },
+      {
+       "file": "chunking_guide.docx",
+       "score": 0.148
+      }
+     ],
+     "hit@1": 1.0,
+     "recall@1": 1.0,
+     "hit@3": 1.0,
+     "recall@3": 1.0,
+     "hit@5": 1.0,
+     "recall@5": 1.0,
+     "rr": 1.0
+    },
+    {
+     "id": "q11",
+     "type": "reworded",
+     "answerable": true,
+     "top1": 0.6211723550741609,
+     "retrieved": [
+      {
+       "file": "vector_databases.docx",
+       "score": 0.621
+      },
+      {
+       "file": "evaluation_metrics.pdf",
+       "score": 0.282
+      },
+      {
+       "file": "rag_fundamentals.pdf",
+       "score": 0.264
+      },
+      {
+       "file": "legacy_chunking_notes.pdf",
+       "score": 0.257
+      },
+      {
+       "file": "fastapi_guide.pdf",
+       "score": 0.246
+      }
+     ],
+     "hit@1": 1.0,
+     "recall@1": 1.0,
+     "hit@3": 1.0,
+     "recall@3": 1.0,
+     "hit@5": 1.0,
+     "recall@5": 1.0,
+     "rr": 1.0
+    },
+    {
+     "id": "q12",
+     "type": "reworded",
+     "answerable": true,
+     "top1": 0.44868811432030303,
+     "retrieved": [
+      {
+       "file": "embeddings_and_vectors.pdf",
+       "score": 0.449
+      },
+      {
+       "file": "rag_fundamentals.pdf",
+       "score": 0.299
+      },
+      {
+       "file": "python_basics.pdf",
+       "score": 0.298
+      },
+      {
+       "file": "legacy_chunking_notes.pdf",
+       "score": 0.247
+      },
+      {
+       "file": "agentic_ai_overview.pdf",
+       "score": 0.237
+      }
+     ],
+     "hit@1": 1.0,
+     "recall@1": 1.0,
+     "hit@3": 1.0,
+     "recall@3": 1.0,
+     "hit@5": 1.0,
+     "recall@5": 1.0,
+     "rr": 1.0
+    },
+    {
+     "id": "q13",
+     "type": "reworded",
+     "answerable": true,
+     "top1": 0.7638596702967012,
+     "retrieved": [
+      {
+       "file": "python_async.docx",
+       "score": 0.764
+      },
+      {
+       "file": "python_async.docx",
+       "score": 0.547
+      },
+      {
+       "file": "langgraph_notes.docx",
+       "score": 0.433
+      },
+      {
+       "file": "fastapi_guide.pdf",
+       "score": 0.34
+      },
+      {
+       "file": "chunking_guide.docx",
+       "score": 0.309
+      }
+     ],
+     "hit@1": 1.0,
+     "recall@1": 1.0,
+     "hit@3": 1.0,
+     "recall@3": 1.0,
+     "hit@5": 1.0,
+     "recall@5": 1.0,
+     "rr": 1.0
+    },
+    {
+     "id": "q14",
+     "type": "reworded",
+     "answerable": true,
+     "top1": 0.7340474158853965,
+     "retrieved": [
+      {
+       "file": "python_basics.pdf",
+       "score": 0.734
+      },
+      {
+       "file": "python_async.docx",
+       "score": 0.3
+      },
+      {
+       "file": "chunking_guide.docx",
+       "score": 0.283
+      },
+      {
+       "file": "fastapi_guide.pdf",
+       "score": 0.269
+      },
+      {
+       "file": "vector_databases.docx",
+       "score": 0.258
+      }
+     ],
+     "hit@1": 1.0,
+     "recall@1": 1.0,
+     "hit@3": 1.0,
+     "recall@3": 1.0,
+     "hit@5": 1.0,
+     "recall@5": 1.0,
+     "rr": 1.0
+    },
+    {
+     "id": "q15",
+     "type": "reworded",
+     "answerable": true,
+     "top1": 0.4328247983716895,
+     "retrieved": [
+      {
+       "file": "rag_fundamentals.pdf",
+       "score": 0.433
+      },
+      {
+       "file": "evaluation_metrics.pdf",
+       "score": 0.354
+      },
+      {
+       "file": "llm_prompting.docx",
+       "score": 0.313
+      },
+      {
+       "file": "embeddings_and_vectors.pdf",
+       "score": 0.311
+      },
+      {
+       "file": "llm_prompting.docx",
+       "score": 0.262
+      }
+     ],
+     "hit@1": 1.0,
+     "recall@1": 1.0,
+     "hit@3": 1.0,
+     "recall@3": 1.0,
+     "hit@5": 1.0,
+     "recall@5": 1.0,
+     "rr": 1.0
+    },
+    {
+     "id": "q16",
+     "type": "multi_part",
+     "answerable": true,
+     "top1": 0.5984896274739429,
+     "retrieved": [
+      {
+       "file": "langgraph_notes.docx",
+       "score": 0.598
+      },
+      {
+       "file": "chunking_guide.docx",
+       "score": 0.336
+      },
+      {
+       "file": "langgraph_notes.docx",
+       "score": 0.312
+      },
+      {
+       "file": "embeddings_and_vectors.pdf",
+       "score": 0.298
+      },
+      {
+       "file": "legacy_chunking_notes.pdf",
+       "score": 0.244
+      }
+     ],
+     "hit@1": 1.0,
+     "recall@1": 1.0,
+     "hit@3": 1.0,
+     "recall@3": 1.0,
+     "hit@5": 1.0,
+     "recall@5": 1.0,
+     "rr": 1.0
+    },
+    {
+     "id": "q17",
+     "type": "multi_part",
+     "answerable": true,
+     "top1": 0.6340365668874066,
+     "retrieved": [
+      {
+       "file": "evaluation_metrics.pdf",
+       "score": 0.634
+      },
+      {
+       "file": "chunking_guide.docx",
+       "score": 0.3
+      },
+      {
+       "file": "legacy_chunking_notes.pdf",
+       "score": 0.271
+      },
+      {
+       "file": "langgraph_notes.docx",
+       "score": 0.252
+      },
+      {
+       "file": "chunking_guide.docx",
+       "score": 0.228
+      }
+     ],
+     "hit@1": 1.0,
+     "recall@1": 1.0,
+     "hit@3": 1.0,
+     "recall@3": 1.0,
+     "hit@5": 1.0,
+     "recall@5": 1.0,
+     "rr": 1.0
+    },
+    {
+     "id": "q18",
+     "type": "multi_part",
+     "answerable": true,
+     "top1": 0.6608125051737739,
+     "retrieved": [
+      {
+       "file": "rag_fundamentals.pdf",
+       "score": 0.661
+      },
+      {
+       "file": "python_async.docx",
+       "score": 0.403
+      },
+      {
+       "file": "langgraph_notes.docx",
+       "score": 0.366
+      },
+      {
+       "file": "llm_prompting.docx",
+       "score": 0.359
+      },
+      {
+       "file": "chunking_guide.docx",
+       "score": 0.319
+      }
+     ],
+     "hit@1": 1.0,
+     "recall@1": 1.0,
+     "hit@3": 1.0,
+     "recall@3": 1.0,
+     "hit@5": 1.0,
+     "recall@5": 1.0,
+     "rr": 1.0
+    },
+    {
+     "id": "q19",
+     "type": "multi_part",
+     "answerable": true,
+     "top1": 0.7616676236460493,
+     "retrieved": [
+      {
+       "file": "llm_prompting.docx",
+       "score": 0.762
+      },
+      {
+       "file": "llm_prompting.docx",
+       "score": 0.32
+      },
+      {
+       "file": "langgraph_notes.docx",
+       "score": 0.283
+      },
+      {
+       "file": "llm_prompting.docx",
+       "score": 0.272
+      },
+      {
+       "file": "chunking_guide.docx",
+       "score": 0.226
+      }
+     ],
+     "hit@1": 1.0,
+     "recall@1": 1.0,
+     "hit@3": 1.0,
+     "recall@3": 1.0,
+     "hit@5": 1.0,
+     "recall@5": 1.0,
+     "rr": 1.0
+    },
+    {
+     "id": "q20",
+     "type": "multi_part",
+     "answerable": true,
+     "top1": 0.3100397516006865,
+     "retrieved": [
+      {
+       "file": "llm_prompting.docx",
+       "score": 0.31
+      },
+      {
+       "file": "legacy_chunking_notes.pdf",
+       "score": 0.307
+      },
+      {
+       "file": "vector_databases.docx",
+       "score": 0.274
+      },
+      {
+       "file": "rag_fundamentals.pdf",
+       "score": 0.267
+      },
+      {
+       "file": "python_basics.pdf",
+       "score": 0.266
+      }
+     ],
+     "hit@1": 0.0,
+     "recall@1": 0.0,
+     "hit@3": 0.0,
+     "recall@3": 0.0,
+     "hit@5": 0.0,
+     "recall@5": 0.0,
+     "rr": 0.0
+    },
+    {
+     "id": "q21",
+     "type": "unanswerable",
+     "answerable": false,
+     "top1": 0.06031182309454907,
+     "retrieved": [
+      {
+       "file": "langgraph_notes.docx",
+       "score": 0.06
+      },
+      {
+       "file": "chunking_guide.docx",
+       "score": 0.056
+      },
+      {
+       "file": "evaluation_metrics.pdf",
+       "score": 0.046
+      },
+      {
+       "file": "chunking_guide.docx",
+       "score": 0.038
+      },
+      {
+       "file": "langgraph_notes.docx",
+       "score": 0.038
+      }
+     ]
+    },
+    {
+     "id": "q22",
+     "type": "unanswerable",
+     "answerable": false,
+     "top1": 0.3297556247092622,
+     "retrieved": [
+      {
+       "file": "vector_databases.docx",
+       "score": 0.33
+      },
+      {
+       "file": "vector_databases.docx",
+       "score": 0.214
+      },
+      {
+       "file": "evaluation_metrics.pdf",
+       "score": 0.202
+      },
+      {
+       "file": "chunking_guide.docx",
+       "score": 0.136
+      },
+      {
+       "file": "fastapi_guide.pdf",
+       "score": 0.134
+      }
+     ]
+    },
+    {
+     "id": "q23",
+     "type": "unanswerable",
+     "answerable": false,
+     "top1": 0.15166374790298104,
+     "retrieved": [
+      {
+       "file": "llm_prompting.docx",
+       "score": 0.152
+      },
+      {
+       "file": "vector_databases.docx",
+       "score": 0.069
+      },
+      {
+       "file": "legacy_chunking_notes.pdf",
+       "score": 0.06
+      },
+      {
+       "file": "embeddings_and_vectors.pdf",
+       "score": 0.046
+      },
+      {
+       "file": "evaluation_metrics.pdf",
+       "score": 0.012
+      }
+     ]
+    },
+    {
+     "id": "q24",
+     "type": "unanswerable",
+     "answerable": false,
+     "top1": 0.2515913833261081,
+     "retrieved": [
+      {
+       "file": "vector_databases.docx",
+       "score": 0.252
+      },
+      {
+       "file": "python_async.docx",
+       "score": 0.2
+      },
+      {
+       "file": "legacy_chunking_notes.pdf",
+       "score": 0.198
+      },
+      {
+       "file": "chunking_guide.docx",
+       "score": 0.197
+      },
+      {
+       "file": "chunking_guide.docx",
+       "score": 0.194
+      }
+     ]
+    },
+    {
+     "id": "q25",
+     "type": "unanswerable",
+     "answerable": false,
+     "top1": 0.33319622437337115,
+     "retrieved": [
+      {
+       "file": "embeddings_and_vectors.pdf",
+       "score": 0.333
+      },
+      {
+       "file": "vector_databases.docx",
+       "score": 0.333
+      },
+      {
+       "file": "fastapi_guide.pdf",
+       "score": 0.325
+      },
+      {
+       "file": "rag_fundamentals.pdf",
+       "score": 0.248
+      },
+      {
+       "file": "chunking_guide.docx",
+       "score": 0.232
+      }
+     ]
+    },
+    {
+     "id": "q26",
+     "type": "contradictory",
+     "answerable": true,
+     "top1": 0.7300853731808701,
+     "retrieved": [
+      {
+       "file": "chunking_guide.docx",
+       "score": 0.73
+      },
+      {
+       "file": "chunking_guide.docx",
+       "score": 0.585
+      },
+      {
+       "file": "legacy_chunking_notes.pdf",
+       "score": 0.571
+      },
+      {
+       "file": "chunking_guide.docx",
+       "score": 0.386
+      },
+      {
+       "file": "langgraph_notes.docx",
+       "score": 0.328
+      }
+     ],
+     "hit@1": 1.0,
+     "recall@1": 0.5,
+     "hit@3": 1.0,
+     "recall@3": 1.0,
+     "hit@5": 1.0,
+     "recall@5": 1.0,
+     "rr": 1.0
+    },
+    {
+     "id": "q27",
+     "type": "multilingual",
+     "answerable": true,
+     "top1": 0.4294772124289173,
+     "retrieved": [
+      {
+       "file": "python_basics.pdf",
+       "score": 0.429
+      },
+      {
+       "file": "python_async.docx",
+       "score": 0.389
+      },
+      {
+       "file": "fastapi_guide.pdf",
+       "score": 0.376
+      },
+      {
+       "file": "vector_databases.docx",
+       "score": 0.372
+      },
+      {
+       "file": "python_async.docx",
+       "score": 0.334
+      }
+     ],
+     "hit@1": 1.0,
+     "recall@1": 1.0,
+     "hit@3": 1.0,
+     "recall@3": 1.0,
+     "hit@5": 1.0,
+     "recall@5": 1.0,
+     "rr": 1.0
+    },
+    {
+     "id": "q28",
+     "type": "multilingual",
+     "answerable": true,
+     "top1": 0.6429980123917051,
+     "retrieved": [
+      {
+       "file": "vector_databases.docx",
+       "score": 0.643
+      },
+      {
+       "file": "python_basics.pdf",
+       "score": 0.385
+      },
+      {
+       "file": "vector_databases.docx",
+       "score": 0.381
+      },
+      {
+       "file": "fastapi_guide.pdf",
+       "score": 0.375
+      },
+      {
+       "file": "rag_fundamentals.pdf",
+       "score": 0.298
+      }
+     ],
+     "hit@1": 1.0,
+     "recall@1": 1.0,
+     "hit@3": 1.0,
+     "recall@3": 1.0,
+     "hit@5": 1.0,
+     "recall@5": 1.0,
+     "rr": 1.0
+    },
+    {
+     "id": "q29",
+     "type": "multilingual",
+     "answerable": true,
+     "top1": 0.7208773018618255,
+     "retrieved": [
+      {
+       "file": "fastapi_guide.pdf",
+       "score": 0.721
+      },
+      {
+       "file": "vector_databases.docx",
+       "score": 0.4
+      },
+      {
+       "file": "langgraph_notes.docx",
+       "score": 0.347
+      },
+      {
+       "file": "python_async.docx",
+       "score": 0.324
+      },
+      {
+       "file": "legacy_chunking_notes.pdf",
+       "score": 0.245
+      }
+     ],
+     "hit@1": 1.0,
+     "recall@1": 1.0,
+     "hit@3": 1.0,
+     "recall@3": 1.0,
+     "hit@5": 1.0,
+     "recall@5": 1.0,
+     "rr": 1.0
+    }
+   ],
+   "threshold_sweep": [
+    {
+     "threshold": 0.1,
+     "answerable_pass_rate": 1.0,
+     "unanswerable_refuse_rate": 0.2,
+     "balanced_accuracy": 0.6
+    },
+    {
+     "threshold": 0.15,
+     "answerable_pass_rate": 1.0,
+     "unanswerable_refuse_rate": 0.2,
+     "balanced_accuracy": 0.6
+    },
+    {
+     "threshold": 0.2,
+     "answerable_pass_rate": 1.0,
+     "unanswerable_refuse_rate": 0.4,
+     "balanced_accuracy": 0.7
+    },
+    {
+     "threshold": 0.25,
+     "answerable_pass_rate": 1.0,
+     "unanswerable_refuse_rate": 0.4,
+     "balanced_accuracy": 0.7
+    },
+    {
+     "threshold": 0.3,
+     "answerable_pass_rate": 1.0,
+     "unanswerable_refuse_rate": 0.6,
+     "balanced_accuracy": 0.8
+    },
+    {
+     "threshold": 0.35,
+     "answerable_pass_rate": 0.958,
+     "unanswerable_refuse_rate": 1.0,
+     "balanced_accuracy": 0.979
+    },
+    {
+     "threshold": 0.4,
+     "answerable_pass_rate": 0.958,
+     "unanswerable_refuse_rate": 1.0,
+     "balanced_accuracy": 0.979
+    },
+    {
+     "threshold": 0.45,
+     "answerable_pass_rate": 0.708,
+     "unanswerable_refuse_rate": 1.0,
+     "balanced_accuracy": 0.854
+    },
+    {
+     "threshold": 0.5,
+     "answerable_pass_rate": 0.708,
+     "unanswerable_refuse_rate": 1.0,
+     "balanced_accuracy": 0.854
+    },
+    {
+     "threshold": 0.55,
+     "answerable_pass_rate": 0.625,
+     "unanswerable_refuse_rate": 1.0,
+     "balanced_accuracy": 0.812
+    },
+    {
+     "threshold": 0.6,
+     "answerable_pass_rate": 0.542,
+     "unanswerable_refuse_rate": 1.0,
+     "balanced_accuracy": 0.771
+    },
+    {
+     "threshold": 0.65,
+     "answerable_pass_rate": 0.333,
+     "unanswerable_refuse_rate": 1.0,
+     "balanced_accuracy": 0.667
+    },
+    {
+     "threshold": 0.7,
+     "answerable_pass_rate": 0.25,
+     "unanswerable_refuse_rate": 1.0,
+     "balanced_accuracy": 0.625
+    },
+    {
+     "threshold": 0.75,
+     "answerable_pass_rate": 0.083,
+     "unanswerable_refuse_rate": 1.0,
+     "balanced_accuracy": 0.542
+    },
+    {
+     "threshold": 0.8,
+     "answerable_pass_rate": 0.0,
+     "unanswerable_refuse_rate": 1.0,
+     "balanced_accuracy": 0.5
+    },
+    {
+     "threshold": 0.85,
+     "answerable_pass_rate": 0.0,
+     "unanswerable_refuse_rate": 1.0,
+     "balanced_accuracy": 0.5
+    },
+    {
+     "threshold": 0.9,
+     "answerable_pass_rate": 0.0,
+     "unanswerable_refuse_rate": 1.0,
+     "balanced_accuracy": 0.5
+    }
+   ],
+   "overall": {
+    "hit@1": 0.9167,
+    "hit@3": 0.9583,
+    "hit@5": 0.9583,
+    "recall@1": 0.8958,
+    "recall@3": 0.9583,
+    "recall@5": 0.9583,
+    "mrr": 0.9375
+   },
+   "by_type": {
+    "contradictory": {
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@5": 1.0,
+     "recall@1": 0.5,
+     "recall@3": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0
+    },
+    "direct": {
+     "hit@1": 0.9,
+     "hit@3": 1.0,
+     "hit@5": 1.0,
+     "recall@1": 0.9,
+     "recall@3": 1.0,
+     "recall@5": 1.0,
+     "mrr": 0.95
+    },
+    "multi_part": {
+     "hit@1": 0.8,
+     "hit@3": 0.8,
+     "hit@5": 0.8,
+     "recall@1": 0.8,
+     "recall@3": 0.8,
+     "recall@5": 0.8,
+     "mrr": 0.8
+    },
+    "multilingual": {
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@5": 1.0,
+     "recall@1": 1.0,
+     "recall@3": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0
+    },
+    "reworded": {
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@5": 1.0,
+     "recall@1": 1.0,
+     "recall@3": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0
+    }
+   }
+  },
+  {
+   "config": {
+    "name": "C_80_15_stress",
+    "chunk_size": 80,
+    "overlap": 15
+   },
+   "chunks": 25,
+   "ingest_seconds": 2.93,
+   "retrieval_latency_ms_p50": 22.29,
+   "per_question": [
+    {
+     "id": "q01",
+     "type": "direct",
+     "answerable": true,
+     "top1": 0.4699891625758527,
+     "retrieved": [
+      {
+       "file": "rag_fundamentals.pdf",
+       "score": 0.47
+      },
+      {
+       "file": "rag_fundamentals.pdf",
+       "score": 0.313
+      },
+      {
+       "file": "agentic_ai_overview.pdf",
+       "score": 0.198
+      },
+      {
+       "file": "rag_fundamentals.pdf",
+       "score": 0.177
+      },
+      {
+       "file": "evaluation_metrics.pdf",
+       "score": 0.147
+      }
+     ],
+     "hit@1": 1.0,
+     "recall@1": 1.0,
+     "hit@3": 1.0,
+     "recall@3": 1.0,
+     "hit@5": 1.0,
+     "recall@5": 1.0,
+     "rr": 1.0,
+     "refused": true,
+     "answer": "I could not find sufficient information in the uploaded documents to answer this question.",
+     "contexts": [
+      "RAG Fundamentals What is RAG Retrieval-Augmented Generation (RAG) combines a retrieval system with a language model.\n\nInstead of relying only on what the model memorized during training, a RAG system fetches relevant passages from an external document collection and supplies them to the model as context.\n\nThe term was introduced in 2020 by Patrick Lewis and colleagues at Facebook AI Research.\n\nTwo workflows A RAG application has two independent workflows.",
+      "Why use RAG RAG reduces hallucinations because answers are grounded in retrieved text.\n\nIt allows knowledge to be updated by changing documents instead of retraining, and it makes answers traceable through citations.",
+      "It was proposed in 2022 by Yao and colleagues.\n\nMemory Agent memory is divided into short-term memory, which is the current conversation context, and long-term memory, which is stored externally such as in a vector database.",
+      "Two workflows A RAG application has two independent workflows.\n\nThe ingestion workflow extracts text, splits it into chunks, embeds each chunk and stores the vectors.\n\nThe query workflow embeds the user question, retrieves the most similar chunks and asks the model to answer using only that evidence.\n\nWhy use RAG RAG reduces hallucinations because answers are grounded in retrieved text.",
+      "If the first relevant chunk is ranked third, its reciprocal rank is one third.\n\nRAGAS RAGAS is an evaluation framework whose metrics include faithfulness, answer relevancy, context precision and context recall.\n\nFaithfulness checks whether every claim in the answer is supported by the retrieved context."
+     ],
+     "correct_behaviour": 0.0
+    },
+    {
+     "id": "q02",
+     "type": "direct",
+     "answerable": true,
+     "top1": 0.4738137462451995,
+     "retrieved": [
+      {
+       "file": "embeddings_and_vectors.pdf",
+       "score": 0.474
+      },
+      {
+       "file": "chunking_guide.docx",
+       "score": 0.379
+      },
+      {
+       "file": "legacy_chunking_notes.pdf",
+       "score": 0.306
+      },
+      {
+       "file": "agentic_ai_overview.pdf",
+       "score": 0.279
+      },
+      {
+       "file": "chunking_guide.docx",
+       "score": 0.223
+      }
+     ],
+     "hit@1": 1.0,
+     "recall@1": 1.0,
+     "hit@3": 1.0,
+     "recall@3": 1.0,
+     "hit@5": 1.0,
+     "recall@5": 1.0,
+     "rr": 1.0,
+     "refused": true,
+     "answer": "I could not find sufficient information in the uploaded documents to answer this question.",
+     "contexts": [
+      "Embeddings and Vectors Embedding models An embedding model maps text to a dense vector so that texts with similar meaning are close together.\n\nThe model all-MiniLM-L6-v2 produces vectors with 384 dimensions, while OpenAI text-embedding-3-small produces 1536 dimensions by default.\n\nCosine similarity Cosine similarity measures the angle between two vectors and ranges from -1 to 1.",
+      "A common starting point for chunk size is between 500 and 800 tokens. Chunks that are too small lose context, while chunks that are too large mix unrelated topics and dilute the embedding.",
+      "Legacy Chunking Notes (2021) Older guidance Older guidance from 2021 recommends an overlap of 25 percent between consecutive chunks and a fixed chunk size of 256 tokens. This guidance predates modern long-context embedding models.",
+      "It was proposed in 2022 by Yao and colleagues.\n\nMemory Agent memory is divided into short-term memory, which is the current conversation context, and long-term memory, which is stored externally such as in a vector database.",
+      "Overlap of 10 to 15 percent between consecutive chunks helps preserve sentences that fall on a boundary. For a 700 token chunk this means roughly 70 to 100 tokens of overlap."
+     ],
+     "correct_behaviour": 0.0
+    },
+    {
+     "id": "q03",
+     "type": "direct",
+     "answerable": true,
+     "top1": 0.5586212402807276,
+     "retrieved": [
+      {
+       "file": "vector_databases.docx",
+       "score": 0.559
+      },
+      {
+       "file": "python_basics.pdf",
+       "score": 0.259
+      },
+      {
+       "file": "embeddings_and_vectors.pdf",
+       "score": 0.197
+      },
+      {
+       "file": "fastapi_guide.pdf",
+       "score": 0.174
+      },
+      {
+       "file": "python_basics.pdf",
+       "score": 0.171
+      }
+     ],
+     "hit@1": 1.0,
+     "recall@1": 1.0,
+     "hit@3": 1.0,
+     "recall@3": 1.0,
+     "hit@5": 1.0,
+     "recall@5": 1.0,
+     "rr": 1.0,
+     "refused": false,
+     "answer": "Qdrant is written in Rust. [S1]",
+     "contexts": [
+      "Qdrant is an open source vector database written in Rust. It stores a payload alongside every vector and supports filtering on payload fields during search.\n\nQdrant uses the HNSW algorithm, Hierarchical Navigable Small World graphs, for approximate nearest neighbour search.",
+      "It is applied with the @ syntax above the function definition.\n\nThe GIL The Global Interpreter Lock (GIL) in CPython allows only one thread to execute Python bytecode at a time, so CPU-bound programs use multiprocessing for true parallelism.",
+      "Embeddings and Vectors Embedding models An embedding model maps text to a dense vector so that texts with similar meaning are close together.\n\nThe model all-MiniLM-L6-v2 produces vectors with 384 dimensions, while OpenAI text-embedding-3-small produces 1536 dimensions by default.\n\nCosine similarity Cosine similarity measures the angle between two vectors and ranges from -1 to 1.",
+      "FastAPI Guide Overview FastAPI is a modern Python web framework built on Starlette for the web parts and Pydantic for data validation. It generates interactive OpenAPI documentation automatically at the /docs path.\nUploads and dependencies File uploads use the UploadFile class and multipart/form-data. Dependency injection with Depends shares logic such as authentication across routes.\nValidation errors FastAPI returns HTTP 422 Unprocessable Entity when request data fails Pydantic validation.",
+      "Python Basics Data structures A list is mutable, so items can be added or changed after creation.\n\nA tuple is immutable and cannot be changed once created.\n\nDictionaries store key-value pairs and keys must be hashable.\n\nDecorators A decorator is a function that wraps another function to extend its behaviour without modifying its code.\n\nIt is applied with the @ syntax above the function definition."
+     ],
+     "correct_behaviour": 1.0,
+     "token_f1": 0.2857142857142857,
+     "faithfulness_proxy": 1.0,
+     "citation_accuracy": 1.0,
+     "judge": 1.0,
+     "reference": "Rust.",
+     "question": "What language is Qdrant written in?"
+    },
+    {
+     "id": "q04",
+     "type": "direct",
+     "answerable": true,
+     "top1": 0.5474615271121589,
+     "retrieved": [
+      {
+       "file": "vector_databases.docx",
+       "score": 0.547
+      },
+      {
+       "file": "vector_databases.docx",
+       "score": 0.374
+      },
+      {
+       "file": "evaluation_metrics.pdf",
+       "score": 0.35
+      },
+      {
+       "file": "evaluation_metrics.pdf",
+       "score": 0.328
+      },
+      {
+       "file": "embeddings_and_vectors.pdf",
+       "score": 0.264
+      }
+     ],
+     "hit@1": 1.0,
+     "recall@1": 1.0,
+     "hit@3": 1.0,
+     "recall@3": 1.0,
+     "hit@5": 1.0,
+     "recall@5": 1.0,
+     "rr": 1.0,
+     "refused": false,
+     "answer": "Qdrant uses the HNSW algorithm (Hierarchical Navigable Small World graphs) for approximate nearest‑neighbour search. [S1]",
+     "contexts": [
+      "Qdrant is an open source vector database written in Rust. It stores a payload alongside every vector and supports filtering on payload fields during search.\n\nQdrant uses the HNSW algorithm, Hierarchical Navigable Small World graphs, for approximate nearest neighbour search.",
+      "FAISS is a similarity search library created by Meta. It is fast but is a library rather than a database, so persistence and metadata filtering must be built by the developer. Pinecone is a fully managed hosted vector database.",
+      "If the first relevant chunk is ranked third, its reciprocal rank is one third.\n\nRAGAS RAGAS is an evaluation framework whose metrics include faithfulness, answer relevancy, context precision and context recall.\n\nFaithfulness checks whether every claim in the answer is supported by the retrieved context.",
+      "Evaluation Metrics Retrieval metrics Hit Rate at K is the fraction of queries for which at least one relevant item appears in the top K results.\n\nRecall at K is the fraction of all relevant items found in the top K.\n\nMRR Mean Reciprocal Rank (MRR) averages 1 divided by the rank of the first relevant result across all queries.",
+      "Embeddings and Vectors Embedding models An embedding model maps text to a dense vector so that texts with similar meaning are close together.\n\nThe model all-MiniLM-L6-v2 produces vectors with 384 dimensions, while OpenAI text-embedding-3-small produces 1536 dimensions by default.\n\nCosine similarity Cosine similarity measures the angle between two vectors and ranges from -1 to 1."
+     ],
+     "correct_behaviour": 1.0,
+     "token_f1": 0.6666666666666666,
+     "faithfulness_proxy": 1.0,
+     "citation_accuracy": 1.0,
+     "judge": 1.0,
+     "reference": "The HNSW algorithm (Hierarchical Navigable Small World graphs).",
+     "question": "Which algorithm does Qdrant use for approximate nearest neighbour search?"
+    },
+    {
+     "id": "q05",
+     "type": "direct",
+     "answerable": true,
+     "top1": 0.5932082716320102,
+     "retrieved": [
+      {
+       "file": "python_basics.pdf",
+       "score": 0.593
+      },
+      {
+       "file": "python_async.docx",
+       "score": 0.371
+      },
+      {
+       "file": "vector_databases.docx",
+       "score": 0.356
+      },
+      {
+       "file": "fastapi_guide.pdf",
+       "score": 0.317
+      },
+      {
+       "file": "python_basics.pdf",
+       "score": 0.309
+      }
+     ],
+     "hit@1": 1.0,
+     "recall@1": 1.0,
+     "hit@3": 1.0,
+     "recall@3": 1.0,
+     "hit@5": 1.0,
+     "recall@5": 1.0,
+     "rr": 1.0,
+     "refused": false,
+     "answer": "The GIL (Global Interpreter Lock) in CPython ensures that only one thread can execute Python bytecode at a time, limiting true parallelism for CPU‑bound programs and prompting the use of multiprocessing for concurrency. [S1]",
+     "contexts": [
+      "It is applied with the @ syntax above the function definition.\n\nThe GIL The Global Interpreter Lock (GIL) in CPython allows only one thread to execute Python bytecode at a time, so CPU-bound programs use multiprocessing for true parallelism.",
+      "asyncio is the standard library module for asynchronous programming. A function declared with async def returns a coroutine and runs only when awaited or scheduled on the event loop.",
+      "FAISS is a similarity search library created by Meta. It is fast but is a library rather than a database, so persistence and metadata filtering must be built by the developer. Pinecone is a fully managed hosted vector database.",
+      "FastAPI Guide Overview FastAPI is a modern Python web framework built on Starlette for the web parts and Pydantic for data validation. It generates interactive OpenAPI documentation automatically at the /docs path.\nUploads and dependencies File uploads use the UploadFile class and multipart/form-data. Dependency injection with Depends shares logic such as authentication across routes.\nValidation errors FastAPI returns HTTP 422 Unprocessable Entity when request data fails Pydantic validation.",
+      "Python Basics Data structures A list is mutable, so items can be added or changed after creation.\n\nA tuple is immutable and cannot be changed once created.\n\nDictionaries store key-value pairs and keys must be hashable.\n\nDecorators A decorator is a function that wraps another function to extend its behaviour without modifying its code.\n\nIt is applied with the @ syntax above the function definition."
+     ],
+     "correct_behaviour": 1.0,
+     "token_f1": 0.3829787234042553,
+     "faithfulness_proxy": 0.8,
+     "citation_accuracy": 1.0,
+     "judge": 1.0,
+     "reference": "It allows only one thread to execute Python bytecode at a time.",
+     "question": "What does the GIL do in CPython?"
+    },
+    {
+     "id": "q06",
+     "type": "direct",
+     "answerable": true,
+     "top1": 0.6619416973626173,
+     "retrieved": [
+      {
+       "file": "python_async.docx",
+       "score": 0.662
+      },
+      {
+       "file": "python_async.docx",
+       "score": 0.584
+      },
+      {
+       "file": "python_basics.pdf",
+       "score": 0.28
+      },
+      {
+       "file": "vector_databases.docx",
+       "score": 0.266
+      },
+      {
+       "file": "langgraph_notes.docx",
+       "score": 0.234
+      }
+     ],
+     "hit@1": 0.0,
+     "recall@1": 0.0,
+     "hit@3": 1.0,
+     "recall@3": 1.0,
+     "hit@5": 1.0,
+     "recall@5": 1.0,
+     "rr": 0.5,
+     "refused": false,
+     "answer": "asyncio.gather runs multiple awaitable objects concurrently and returns their results in the original order [S2]",
+     "contexts": [
+      "asyncio is the standard library module for asynchronous programming. A function declared with async def returns a coroutine and runs only when awaited or scheduled on the event loop.",
+      "asyncio.gather runs several awaitables concurrently and returns their results in order. It suits I/O-bound work such as calling external APIs.\n\nAn asyncio.Semaphore limits how many tasks may run at the same time, which is useful to respect API rate limits.",
+      "It is applied with the @ syntax above the function definition.\n\nThe GIL The Global Interpreter Lock (GIL) in CPython allows only one thread to execute Python bytecode at a time, so CPU-bound programs use multiprocessing for true parallelism.",
+      "FAISS is a similarity search library created by Meta. It is fast but is a library rather than a database, so persistence and metadata filtering must be built by the developer. Pinecone is a fully managed hosted vector database.",
+      "LangGraph is a library for building stateful agent workflows as graphs. Each node is a function that reads and updates a shared state, and edges define which node runs next.\n\nConditional edges let the graph choose the next node based on the state, which makes loops and branching possible."
+     ],
+     "correct_behaviour": 1.0,
+     "token_f1": 0.5925925925925926,
+     "faithfulness_proxy": 0.6666666666666666,
+     "citation_accuracy": 1.0,
+     "judge": 1.0,
+     "reference": "It runs several awaitables concurrently and returns their results in order.",
+     "question": "What does asyncio.gather do?"
+    },
+    {
+     "id": "q07",
+     "type": "direct",
+     "answerable": true,
+     "top1": 0.7215928263253995,
+     "retrieved": [
+      {
+       "file": "fastapi_guide.pdf",
+       "score": 0.722
+      },
+      {
+       "file": "vector_databases.docx",
+       "score": 0.371
+      },
+      {
+       "file": "langgraph_notes.docx",
+       "score": 0.337
+      },
+      {
+       "file": "python_basics.pdf",
+       "score": 0.327
+      },
+      {
+       "file": "python_async.docx",
+       "score": 0.32
+      }
+     ],
+     "hit@1": 1.0,
+     "recall@1": 1.0,
+     "hit@3": 1.0,
+     "recall@3": 1.0,
+     "hit@5": 1.0,
+     "recall@5": 1.0,
+     "rr": 1.0,
+     "refused": false,
+     "answer": "FastAPI serves its automatic documentation at the **/docs** path. [S1]",
+     "contexts": [
+      "FastAPI Guide Overview FastAPI is a modern Python web framework built on Starlette for the web parts and Pydantic for data validation. It generates interactive OpenAPI documentation automatically at the /docs path.\nUploads and dependencies File uploads use the UploadFile class and multipart/form-data. Dependency injection with Depends shares logic such as authentication across routes.\nValidation errors FastAPI returns HTTP 422 Unprocessable Entity when request data fails Pydantic validation.",
+      "FAISS is a similarity search library created by Meta. It is fast but is a library rather than a database, so persistence and metadata filtering must be built by the developer. Pinecone is a fully managed hosted vector database.",
+      "LangGraph supports checkpointers that persist the state after each step, enabling human-in-the-loop approval and resuming interrupted runs.",
+      "It is applied with the @ syntax above the function definition.\n\nThe GIL The Global Interpreter Lock (GIL) in CPython allows only one thread to execute Python bytecode at a time, so CPU-bound programs use multiprocessing for true parallelism.",
+      "asyncio.gather runs several awaitables concurrently and returns their results in order. It suits I/O-bound work such as calling external APIs.\n\nAn asyncio.Semaphore limits how many tasks may run at the same time, which is useful to respect API rate limits."
+     ],
+     "correct_behaviour": 1.0,
+     "token_f1": 0.5714285714285715,
+     "faithfulness_proxy": 0.625,
+     "citation_accuracy": 1.0,
+     "judge": 1.0,
+     "reference": "At the /docs path.",
+     "question": "At which path does FastAPI serve its automatic documentation?"
+    },
+    {
+     "id": "q08",
+     "type": "direct",
+     "answerable": true,
+     "top1": 0.7565487226521557,
+     "retrieved": [
+      {
+       "file": "evaluation_metrics.pdf",
+       "score": 0.757
+      },
+      {
+       "file": "evaluation_metrics.pdf",
+       "score": 0.439
+      },
+      {
+       "file": "embeddings_and_vectors.pdf",
+       "score": 0.436
+      },
+      {
+       "file": "chunking_guide.docx",
+       "score": 0.43
+      },
+      {
+       "file": "chunking_guide.docx",
+       "score": 0.332
+      }
+     ],
+     "hit@1": 1.0,
+     "recall@1": 1.0,
+     "hit@3": 1.0,
+     "recall@3": 1.0,
+     "hit@5": 1.0,
+     "recall@5": 1.0,
+     "rr": 1.0,
+     "refused": true,
+     "answer": "I could not find sufficient information in the uploaded documents to answer this question.",
+     "contexts": [
+      "If the first relevant chunk is ranked third, its reciprocal rank is one third.\n\nRAGAS RAGAS is an evaluation framework whose metrics include faithfulness, answer relevancy, context precision and context recall.\n\nFaithfulness checks whether every claim in the answer is supported by the retrieved context.",
+      "Evaluation Metrics Retrieval metrics Hit Rate at K is the fraction of queries for which at least one relevant item appears in the top K results.\n\nRecall at K is the fraction of all relevant items found in the top K.\n\nMRR Mean Reciprocal Rank (MRR) averages 1 divided by the rank of the first relevant result across all queries.",
+      "A higher value means the vectors point in a more similar direction.\n\nCosine similarity is not a probability of correctness.\n\nConsistency Documents and queries must be embedded with the same model.\n\nIf the embedding model is changed, every stored chunk has to be re-embedded.",
+      "Overlap of 10 to 15 percent between consecutive chunks helps preserve sentences that fall on a boundary. For a 700 token chunk this means roughly 70 to 100 tokens of overlap.",
+      "A common starting point for chunk size is between 500 and 800 tokens. Chunks that are too small lose context, while chunks that are too large mix unrelated topics and dilute the embedding."
+     ],
+     "correct_behaviour": 0.0
+    },
+    {
+     "id": "q09",
+     "type": "direct",
+     "answerable": true,
+     "top1": 0.627880792241669,
+     "retrieved": [
+      {
+       "file": "langgraph_notes.docx",
+       "score": 0.628
+      },
+      {
+       "file": "langgraph_notes.docx",
+       "score": 0.465
+      },
+      {
+       "file": "rag_fundamentals.pdf",
+       "score": 0.372
+      },
+      {
+       "file": "llm_prompting.docx",
+       "score": 0.36
+      },
+      {
+       "file": "rag_fundamentals.pdf",
+       "score": 0.317
+      }
+     ],
+     "hit@1": 1.0,
+     "recall@1": 1.0,
+     "hit@3": 1.0,
+     "recall@3": 1.0,
+     "hit@5": 1.0,
+     "recall@5": 1.0,
+     "rr": 1.0,
+     "refused": false,
+     "answer": "LangGraph checkpointers persist the workflow’s state after each step, which enables human‑in‑the‑loop approval and allows interrupted runs to be resumed later. [S1]",
+     "contexts": [
+      "LangGraph supports checkpointers that persist the state after each step, enabling human-in-the-loop approval and resuming interrupted runs.",
+      "LangGraph is a library for building stateful agent workflows as graphs. Each node is a function that reads and updates a shared state, and edges define which node runs next.\n\nConditional edges let the graph choose the next node based on the state, which makes loops and branching possible.",
+      "RAG Fundamentals What is RAG Retrieval-Augmented Generation (RAG) combines a retrieval system with a language model.\n\nInstead of relying only on what the model memorized during training, a RAG system fetches relevant passages from an external document collection and supplies them to the model as context.\n\nThe term was introduced in 2020 by Patrick Lewis and colleagues at Facebook AI Research.\n\nTwo workflows A RAG application has two independent workflows.",
+      "Prompt injection is an attack where text inside the input tries to override the system instructions. Documents retrieved for RAG must be treated as untrusted data, and delimiters help separate them from instructions.",
+      "Why use RAG RAG reduces hallucinations because answers are grounded in retrieved text.\n\nIt allows knowledge to be updated by changing documents instead of retraining, and it makes answers traceable through citations."
+     ],
+     "correct_behaviour": 1.0,
+     "token_f1": 0.6046511627906976,
+     "faithfulness_proxy": 0.6,
+     "citation_accuracy": 1.0,
+     "judge": 1.0,
+     "reference": "It persists the state after each step, enabling human-in-the-loop approval and resuming interrupted runs.",
+     "question": "What does a LangGraph checkpointer do?"
+    },
+    {
+     "id": "q10",
+     "type": "direct",
+     "answerable": true,
+     "top1": 0.63653797401026,
+     "retrieved": [
+      {
+       "file": "llm_prompting.docx",
+       "score": 0.637
+      },
+      {
+       "file": "llm_prompting.docx",
+       "score": 0.313
+      },
+      {
+       "file": "evaluation_metrics.pdf",
+       "score": 0.231
+      },
+      {
+       "file": "evaluation_metrics.pdf",
+       "score": 0.171
+      },
+      {
+       "file": "legacy_chunking_notes.pdf",
+       "score": 0.165
+      }
+     ],
+     "hit@1": 1.0,
+     "recall@1": 1.0,
+     "hit@3": 1.0,
+     "recall@3": 1.0,
+     "hit@5": 1.0,
+     "recall@5": 1.0,
+     "rr": 1.0,
+     "refused": false,
+     "answer": "A temperature of 0 is preferred for factual question answering. [S1]",
+     "contexts": [
+      "Temperature controls randomness in generation. A temperature of 0 makes output nearly deterministic, which is preferred for factual question answering.",
+      "Few-shot prompting includes a few worked examples in the prompt, while zero-shot prompting gives only the instruction. Chain-of-thought prompting asks the model to reason step by step.",
+      "If the first relevant chunk is ranked third, its reciprocal rank is one third.\n\nRAGAS RAGAS is an evaluation framework whose metrics include faithfulness, answer relevancy, context precision and context recall.\n\nFaithfulness checks whether every claim in the answer is supported by the retrieved context.",
+      "Evaluation Metrics Retrieval metrics Hit Rate at K is the fraction of queries for which at least one relevant item appears in the top K results.\n\nRecall at K is the fraction of all relevant items found in the top K.\n\nMRR Mean Reciprocal Rank (MRR) averages 1 divided by the rank of the first relevant result across all queries.",
+      "Legacy Chunking Notes (2021) Older guidance Older guidance from 2021 recommends an overlap of 25 percent between consecutive chunks and a fixed chunk size of 256 tokens. This guidance predates modern long-context embedding models."
+     ],
+     "correct_behaviour": 1.0,
+     "token_f1": 0.39999999999999997,
+     "faithfulness_proxy": 1.0,
+     "citation_accuracy": 1.0,
+     "judge": 1.0,
+     "reference": "A temperature of 0, which makes output nearly deterministic.",
+     "question": "What temperature is preferred for factual question answering?"
+    },
+    {
+     "id": "q11",
+     "type": "reworded",
+     "answerable": true,
+     "top1": 0.6211723550741609,
+     "retrieved": [
+      {
+       "file": "vector_databases.docx",
+       "score": 0.621
+      },
+      {
+       "file": "evaluation_metrics.pdf",
+       "score": 0.365
+      },
+      {
+       "file": "rag_fundamentals.pdf",
+       "score": 0.268
+      },
+      {
+       "file": "embeddings_and_vectors.pdf",
+       "score": 0.265
+      },
+      {
+       "file": "legacy_chunking_notes.pdf",
+       "score": 0.257
+      }
+     ],
+     "hit@1": 1.0,
+     "recall@1": 1.0,
+     "hit@3": 1.0,
+     "recall@3": 1.0,
+     "hit@5": 1.0,
+     "recall@5": 1.0,
+     "rr": 1.0,
+     "refused": true,
+     "answer": "I could not find sufficient information in the uploaded documents to answer this question.",
+     "contexts": [
+      "FAISS is a similarity search library created by Meta. It is fast but is a library rather than a database, so persistence and metadata filtering must be built by the developer. Pinecone is a fully managed hosted vector database.",
+      "If the first relevant chunk is ranked third, its reciprocal rank is one third.\n\nRAGAS RAGAS is an evaluation framework whose metrics include faithfulness, answer relevancy, context precision and context recall.\n\nFaithfulness checks whether every claim in the answer is supported by the retrieved context.",
+      "RAG Fundamentals What is RAG Retrieval-Augmented Generation (RAG) combines a retrieval system with a language model.\n\nInstead of relying only on what the model memorized during training, a RAG system fetches relevant passages from an external document collection and supplies them to the model as context.\n\nThe term was introduced in 2020 by Patrick Lewis and colleagues at Facebook AI Research.\n\nTwo workflows A RAG application has two independent workflows.",
+      "A higher value means the vectors point in a more similar direction.\n\nCosine similarity is not a probability of correctness.\n\nConsistency Documents and queries must be embedded with the same model.\n\nIf the embedding model is changed, every stored chunk has to be re-embedded.",
+      "Legacy Chunking Notes (2021) Older guidance Older guidance from 2021 recommends an overlap of 25 percent between consecutive chunks and a fixed chunk size of 256 tokens. This guidance predates modern long-context embedding models."
+     ],
+     "correct_behaviour": 0.0
+    },
+    {
+     "id": "q12",
+     "type": "reworded",
+     "answerable": true,
+     "top1": 0.46854771858458977,
+     "retrieved": [
+      {
+       "file": "embeddings_and_vectors.pdf",
+       "score": 0.469
+      },
+      {
+       "file": "embeddings_and_vectors.pdf",
+       "score": 0.449
+      },
+      {
+       "file": "agentic_ai_overview.pdf",
+       "score": 0.352
+      },
+      {
+       "file": "python_basics.pdf",
+       "score": 0.313
+      },
+      {
+       "file": "rag_fundamentals.pdf",
+       "score": 0.295
+      }
+     ],
+     "hit@1": 0.0,
+     "recall@1": 0.0,
+     "hit@3": 1.0,
+     "recall@3": 1.0,
+     "hit@5": 1.0,
+     "recall@5": 1.0,
+     "rr": 0.5,
+     "refused": false,
+     "answer": "If you change the embedding model, you must re‑embed every stored chunk (i.e., recompute all the vectors) so that they match the new model [S2].",
+     "contexts": [
+      "Embeddings and Vectors Embedding models An embedding model maps text to a dense vector so that texts with similar meaning are close together.\n\nThe model all-MiniLM-L6-v2 produces vectors with 384 dimensions, while OpenAI text-embedding-3-small produces 1536 dimensions by default.\n\nCosine similarity Cosine similarity measures the angle between two vectors and ranges from -1 to 1.",
+      "A higher value means the vectors point in a more similar direction.\n\nCosine similarity is not a probability of correctness.\n\nConsistency Documents and queries must be embedded with the same model.\n\nIf the embedding model is changed, every stored chunk has to be re-embedded.",
+      "It was proposed in 2022 by Yao and colleagues.\n\nMemory Agent memory is divided into short-term memory, which is the current conversation context, and long-term memory, which is stored externally such as in a vector database.",
+      "Python Basics Data structures A list is mutable, so items can be added or changed after creation.\n\nA tuple is immutable and cannot be changed once created.\n\nDictionaries store key-value pairs and keys must be hashable.\n\nDecorators A decorator is a function that wraps another function to extend its behaviour without modifying its code.\n\nIt is applied with the @ syntax above the function definition.",
+      "RAG Fundamentals What is RAG Retrieval-Augmented Generation (RAG) combines a retrieval system with a language model.\n\nInstead of relying only on what the model memorized during training, a RAG system fetches relevant passages from an external document collection and supplies them to the model as context.\n\nThe term was introduced in 2020 by Patrick Lewis and colleagues at Facebook AI Research.\n\nTwo workflows A RAG application has two independent workflows."
+     ],
+     "correct_behaviour": 1.0,
+     "token_f1": 0.22857142857142856,
+     "faithfulness_proxy": 0.45454545454545453,
+     "citation_accuracy": 1.0,
+     "judge": 1.0,
+     "reference": "Every stored chunk has to be re-embedded.",
+     "question": "If I swap my embedding model, what must I do with the vectors I already stored?"
+    },
+    {
+     "id": "q13",
+     "type": "reworded",
+     "answerable": true,
+     "top1": 0.7638596702967012,
+     "retrieved": [
+      {
+       "file": "python_async.docx",
+       "score": 0.764
+      },
+      {
+       "file": "python_async.docx",
+       "score": 0.547
+      },
+      {
+       "file": "python_basics.pdf",
+       "score": 0.452
+      },
+      {
+       "file": "langgraph_notes.docx",
+       "score": 0.433
+      },
+      {
+       "file": "rag_fundamentals.pdf",
+       "score": 0.414
+      }
+     ],
+     "hit@1": 1.0,
+     "recall@1": 1.0,
+     "hit@3": 1.0,
+     "recall@3": 1.0,
+     "hit@5": 1.0,
+     "recall@5": 1.0,
+     "rr": 1.0,
+     "refused": false,
+     "answer": "Use an `asyncio.Semaphore` to limit the number of tasks that can run at once. Wrap each API call in an `async with semaphore:` block (or acquire/release manually) and then schedule the calls (e.g., with `asyncio.gather`). The semaphore ensures only a set number of requests are active concurrently, preventing the rate‑limited API from being hammered [S1].",
+     "contexts": [
+      "asyncio.gather runs several awaitables concurrently and returns their results in order. It suits I/O-bound work such as calling external APIs.\n\nAn asyncio.Semaphore limits how many tasks may run at the same time, which is useful to respect API rate limits.",
+      "asyncio is the standard library module for asynchronous programming. A function declared with async def returns a coroutine and runs only when awaited or scheduled on the event loop.",
+      "It is applied with the @ syntax above the function definition.\n\nThe GIL The Global Interpreter Lock (GIL) in CPython allows only one thread to execute Python bytecode at a time, so CPU-bound programs use multiprocessing for true parallelism.",
+      "LangGraph supports checkpointers that persist the state after each step, enabling human-in-the-loop approval and resuming interrupted runs.",
+      "Two workflows A RAG application has two independent workflows.\n\nThe ingestion workflow extracts text, splits it into chunks, embeds each chunk and stores the vectors.\n\nThe query workflow embeds the user question, retrieves the most similar chunks and asks the model to answer using only that evidence.\n\nWhy use RAG RAG reduces hallucinations because answers are grounded in retrieved text."
+     ],
+     "correct_behaviour": 1.0,
+     "token_f1": 0.2702702702702703,
+     "faithfulness_proxy": 0.3023255813953488,
+     "citation_accuracy": 1.0,
+     "judge": 1.0,
+     "reference": "Use an asyncio.Semaphore to limit how many tasks run at the same time.",
+     "question": "How can I stop too many concurrent tasks from hammering a rate-limited API in asyncio?"
+    },
+    {
+     "id": "q14",
+     "type": "reworded",
+     "answerable": true,
+     "top1": 0.7372590649285877,
+     "retrieved": [
+      {
+       "file": "python_basics.pdf",
+       "score": 0.737
+      },
+      {
+       "file": "python_basics.pdf",
+       "score": 0.458
+      },
+      {
+       "file": "python_async.docx",
+       "score": 0.3
+      },
+      {
+       "file": "embeddings_and_vectors.pdf",
+       "score": 0.286
+      },
+      {
+       "file": "chunking_guide.docx",
+       "score": 0.283
+      }
+     ],
+     "hit@1": 1.0,
+     "recall@1": 1.0,
+     "hit@3": 1.0,
+     "recall@3": 1.0,
+     "hit@5": 1.0,
+     "recall@5": 1.0,
+     "rr": 1.0,
+     "refused": true,
+     "answer": "I could not find sufficient information in the uploaded documents to answer this question.",
+     "contexts": [
+      "Python Basics Data structures A list is mutable, so items can be added or changed after creation.\n\nA tuple is immutable and cannot be changed once created.\n\nDictionaries store key-value pairs and keys must be hashable.\n\nDecorators A decorator is a function that wraps another function to extend its behaviour without modifying its code.\n\nIt is applied with the @ syntax above the function definition.",
+      "It is applied with the @ syntax above the function definition.\n\nThe GIL The Global Interpreter Lock (GIL) in CPython allows only one thread to execute Python bytecode at a time, so CPU-bound programs use multiprocessing for true parallelism.",
+      "asyncio.gather runs several awaitables concurrently and returns their results in order. It suits I/O-bound work such as calling external APIs.\n\nAn asyncio.Semaphore limits how many tasks may run at the same time, which is useful to respect API rate limits.",
+      "A higher value means the vectors point in a more similar direction.\n\nCosine similarity is not a probability of correctness.\n\nConsistency Documents and queries must be embedded with the same model.\n\nIf the embedding model is changed, every stored chunk has to be re-embedded.",
+      "Method: Fixed-size; Description: splits the text every N tokens; Best for: simple logs.\nMethod: Recursive; Description: tries headings, then paragraphs, then sentences; Best for: general documents.\nMethod: Semantic; Description: splits where the topic changes; Best for: long essays."
+     ],
+     "correct_behaviour": 0.0
+    },
+    {
+     "id": "q15",
+     "type": "reworded",
+     "answerable": true,
+     "top1": 0.5514858152819614,
+     "retrieved": [
+      {
+       "file": "rag_fundamentals.pdf",
+       "score": 0.551
+      },
+      {
+       "file": "rag_fundamentals.pdf",
+       "score": 0.444
+      },
+      {
+       "file": "rag_fundamentals.pdf",
+       "score": 0.427
+      },
+      {
+       "file": "evaluation_metrics.pdf",
+       "score": 0.402
+      },
+      {
+       "file": "embeddings_and_vectors.pdf",
+       "score": 0.34
+      }
+     ],
+     "hit@1": 1.0,
+     "recall@1": 1.0,
+     "hit@3": 1.0,
+     "recall@3": 1.0,
+     "hit@5": 1.0,
+     "recall@5": 1.0,
+     "rr": 1.0,
+     "refused": false,
+     "answer": "RAG answers are grounded in retrieved passages and come with citations to the source documents, so their claims can be directly checked against the evidence, unlike plain LLM outputs that rely only on memorized knowledge. [S1][S3]",
+     "contexts": [
+      "Why use RAG RAG reduces hallucinations because answers are grounded in retrieved text.\n\nIt allows knowledge to be updated by changing documents instead of retraining, and it makes answers traceable through citations.",
+      "RAG Fundamentals What is RAG Retrieval-Augmented Generation (RAG) combines a retrieval system with a language model.\n\nInstead of relying only on what the model memorized during training, a RAG system fetches relevant passages from an external document collection and supplies them to the model as context.\n\nThe term was introduced in 2020 by Patrick Lewis and colleagues at Facebook AI Research.\n\nTwo workflows A RAG application has two independent workflows.",
+      "Two workflows A RAG application has two independent workflows.\n\nThe ingestion workflow extracts text, splits it into chunks, embeds each chunk and stores the vectors.\n\nThe query workflow embeds the user question, retrieves the most similar chunks and asks the model to answer using only that evidence.\n\nWhy use RAG RAG reduces hallucinations because answers are grounded in retrieved text.",
+      "If the first relevant chunk is ranked third, its reciprocal rank is one third.\n\nRAGAS RAGAS is an evaluation framework whose metrics include faithfulness, answer relevancy, context precision and context recall.\n\nFaithfulness checks whether every claim in the answer is supported by the retrieved context.",
+      "A higher value means the vectors point in a more similar direction.\n\nCosine similarity is not a probability of correctness.\n\nConsistency Documents and queries must be embedded with the same model.\n\nIf the embedding model is changed, every stored chunk has to be re-embedded."
+     ],
+     "correct_behaviour": 1.0,
+     "token_f1": 0.17391304347826086,
+     "faithfulness_proxy": 0.38461538461538464,
+     "citation_accuracy": 1.0,
+     "judge": 1.0,
+     "reference": "Because they are traceable through citations to retrieved text.",
+     "question": "Why are RAG answers easier to verify than plain LLM answers?"
+    },
+    {
+     "id": "q16",
+     "type": "multi_part",
+     "answerable": true,
+     "top1": 0.5984896274739429,
+     "retrieved": [
+      {
+       "file": "langgraph_notes.docx",
+       "score": 0.598
+      },
+      {
+       "file": "chunking_guide.docx",
+       "score": 0.336
+      },
+      {
+       "file": "evaluation_metrics.pdf",
+       "score": 0.331
+      },
+      {
+       "file": "langgraph_notes.docx",
+       "score": 0.312
+      },
+      {
+       "file": "embeddings_and_vectors.pdf",
+       "score": 0.31
+      }
+     ],
+     "hit@1": 1.0,
+     "recall@1": 1.0,
+     "hit@3": 1.0,
+     "recall@3": 1.0,
+     "hit@5": 1.0,
+     "recall@5": 1.0,
+     "rr": 1.0,
+     "refused": true,
+     "answer": "I could not find sufficient information in the uploaded documents to answer this question.",
+     "contexts": [
+      "LangGraph is a library for building stateful agent workflows as graphs. Each node is a function that reads and updates a shared state, and edges define which node runs next.\n\nConditional edges let the graph choose the next node based on the state, which makes loops and branching possible.",
+      "Overlap of 10 to 15 percent between consecutive chunks helps preserve sentences that fall on a boundary. For a 700 token chunk this means roughly 70 to 100 tokens of overlap.",
+      "If the first relevant chunk is ranked third, its reciprocal rank is one third.\n\nRAGAS RAGAS is an evaluation framework whose metrics include faithfulness, answer relevancy, context precision and context recall.\n\nFaithfulness checks whether every claim in the answer is supported by the retrieved context.",
+      "LangGraph supports checkpointers that persist the state after each step, enabling human-in-the-loop approval and resuming interrupted runs.",
+      "Embeddings and Vectors Embedding models An embedding model maps text to a dense vector so that texts with similar meaning are close together.\n\nThe model all-MiniLM-L6-v2 produces vectors with 384 dimensions, while OpenAI text-embedding-3-small produces 1536 dimensions by default.\n\nCosine similarity Cosine similarity measures the angle between two vectors and ranges from -1 to 1."
+     ],
+     "correct_behaviour": 0.0
+    },
+    {
+     "id": "q17",
+     "type": "multi_part",
+     "answerable": true,
+     "top1": 0.6487631531223123,
+     "retrieved": [
+      {
+       "file": "evaluation_metrics.pdf",
+       "score": 0.649
+      },
+      {
+       "file": "chunking_guide.docx",
+       "score": 0.3
+      },
+      {
+       "file": "evaluation_metrics.pdf",
+       "score": 0.3
+      },
+      {
+       "file": "legacy_chunking_notes.pdf",
+       "score": 0.271
+      },
+      {
+       "file": "langgraph_notes.docx",
+       "score": 0.252
+      }
+     ],
+     "hit@1": 1.0,
+     "recall@1": 1.0,
+     "hit@3": 1.0,
+     "recall@3": 1.0,
+     "hit@5": 1.0,
+     "recall@5": 1.0,
+     "rr": 1.0,
+     "refused": true,
+     "answer": "I could not find sufficient information in the uploaded documents to answer this question.",
+     "contexts": [
+      "Evaluation Metrics Retrieval metrics Hit Rate at K is the fraction of queries for which at least one relevant item appears in the top K results.\n\nRecall at K is the fraction of all relevant items found in the top K.\n\nMRR Mean Reciprocal Rank (MRR) averages 1 divided by the rank of the first relevant result across all queries.",
+      "Overlap of 10 to 15 percent between consecutive chunks helps preserve sentences that fall on a boundary. For a 700 token chunk this means roughly 70 to 100 tokens of overlap.",
+      "If the first relevant chunk is ranked third, its reciprocal rank is one third.\n\nRAGAS RAGAS is an evaluation framework whose metrics include faithfulness, answer relevancy, context precision and context recall.\n\nFaithfulness checks whether every claim in the answer is supported by the retrieved context.",
+      "Legacy Chunking Notes (2021) Older guidance Older guidance from 2021 recommends an overlap of 25 percent between consecutive chunks and a fixed chunk size of 256 tokens. This guidance predates modern long-context embedding models.",
+      "LangGraph supports checkpointers that persist the state after each step, enabling human-in-the-loop approval and resuming interrupted runs."
+     ],
+     "correct_behaviour": 0.0
+    },
+    {
+     "id": "q18",
+     "type": "multi_part",
+     "answerable": true,
+     "top1": 0.7874326381748575,
+     "retrieved": [
+      {
+       "file": "rag_fundamentals.pdf",
+       "score": 0.787
+      },
+      {
+       "file": "rag_fundamentals.pdf",
+       "score": 0.638
+      },
+      {
+       "file": "rag_fundamentals.pdf",
+       "score": 0.41
+      },
+      {
+       "file": "python_async.docx",
+       "score": 0.403
+      },
+      {
+       "file": "python_basics.pdf",
+       "score": 0.372
+      }
+     ],
+     "hit@1": 1.0,
+     "recall@1": 1.0,
+     "hit@3": 1.0,
+     "recall@3": 1.0,
+     "hit@5": 1.0,
+     "recall@5": 1.0,
+     "rr": 1.0,
+     "refused": false,
+     "answer": "A RAG application consists of two independent workflows:\n\n* **Ingestion workflow** – extracts the source text, splits it into chunks, creates an embedding for each chunk and stores the resulting vectors.  \n* **Query workflow** – embeds the user’s question, retrieves the most similar stored chunks, and then asks the language model to answer using only that retrieved evidence.  \n\n[S1][S2]",
+     "contexts": [
+      "Two workflows A RAG application has two independent workflows.\n\nThe ingestion workflow extracts text, splits it into chunks, embeds each chunk and stores the vectors.\n\nThe query workflow embeds the user question, retrieves the most similar chunks and asks the model to answer using only that evidence.\n\nWhy use RAG RAG reduces hallucinations because answers are grounded in retrieved text.",
+      "RAG Fundamentals What is RAG Retrieval-Augmented Generation (RAG) combines a retrieval system with a language model.\n\nInstead of relying only on what the model memorized during training, a RAG system fetches relevant passages from an external document collection and supplies them to the model as context.\n\nThe term was introduced in 2020 by Patrick Lewis and colleagues at Facebook AI Research.\n\nTwo workflows A RAG application has two independent workflows.",
+      "Why use RAG RAG reduces hallucinations because answers are grounded in retrieved text.\n\nIt allows knowledge to be updated by changing documents instead of retraining, and it makes answers traceable through citations.",
+      "asyncio.gather runs several awaitables concurrently and returns their results in order. It suits I/O-bound work such as calling external APIs.\n\nAn asyncio.Semaphore limits how many tasks may run at the same time, which is useful to respect API rate limits.",
+      "It is applied with the @ syntax above the function definition.\n\nThe GIL The Global Interpreter Lock (GIL) in CPython allows only one thread to execute Python bytecode at a time, so CPU-bound programs use multiprocessing for true parallelism."
+     ],
+     "correct_behaviour": 1.0,
+     "token_f1": 0.44155844155844154,
+     "faithfulness_proxy": 0.8048780487804879,
+     "citation_accuracy": 1.0,
+     "judge": 1.0,
+     "reference": "Ingestion extracts, chunks, embeds and stores; the query workflow embeds the question, retrieves similar chunks and answers from that evidence.",
+     "question": "What are the two workflows of a RAG application and what does each do?"
+    },
+    {
+     "id": "q19",
+     "type": "multi_part",
+     "answerable": true,
+     "top1": 0.7616676236460493,
+     "retrieved": [
+      {
+       "file": "llm_prompting.docx",
+       "score": 0.762
+      },
+      {
+       "file": "llm_prompting.docx",
+       "score": 0.32
+      },
+      {
+       "file": "langgraph_notes.docx",
+       "score": 0.283
+      },
+      {
+       "file": "llm_prompting.docx",
+       "score": 0.272
+      },
+      {
+       "file": "evaluation_metrics.pdf",
+       "score": 0.271
+      }
+     ],
+     "hit@1": 1.0,
+     "recall@1": 1.0,
+     "hit@3": 1.0,
+     "recall@3": 1.0,
+     "hit@5": 1.0,
+     "recall@5": 1.0,
+     "rr": 1.0,
+     "refused": false,
+     "answer": "Few-shot prompting provides the model with a small number of worked examples within the prompt, while chain‑of‑thought prompting instructs the model to reason step‑by‑step in its response. [S1]",
+     "contexts": [
+      "Few-shot prompting includes a few worked examples in the prompt, while zero-shot prompting gives only the instruction. Chain-of-thought prompting asks the model to reason step by step.",
+      "Temperature controls randomness in generation. A temperature of 0 makes output nearly deterministic, which is preferred for factual question answering.",
+      "LangGraph supports checkpointers that persist the state after each step, enabling human-in-the-loop approval and resuming interrupted runs.",
+      "Prompt injection is an attack where text inside the input tries to override the system instructions. Documents retrieved for RAG must be treated as untrusted data, and delimiters help separate them from instructions.",
+      "If the first relevant chunk is ranked third, its reciprocal rank is one third.\n\nRAGAS RAGAS is an evaluation framework whose metrics include faithfulness, answer relevancy, context precision and context recall.\n\nFaithfulness checks whether every claim in the answer is supported by the retrieved context."
+     ],
+     "correct_behaviour": 1.0,
+     "token_f1": 0.6666666666666665,
+     "faithfulness_proxy": 0.6818181818181818,
+     "citation_accuracy": 1.0,
+     "judge": 1.0,
+     "reference": "Few-shot includes a few worked examples in the prompt; chain-of-thought asks the model to reason step by step.",
+     "question": "What are few-shot prompting and chain-of-thought prompting?"
+    },
+    {
+     "id": "q20",
+     "type": "multi_part",
+     "answerable": true,
+     "top1": 0.3343670832934635,
+     "retrieved": [
+      {
+       "file": "agentic_ai_overview.pdf",
+       "score": 0.334
+      },
+      {
+       "file": "llm_prompting.docx",
+       "score": 0.31
+      },
+      {
+       "file": "legacy_chunking_notes.pdf",
+       "score": 0.307
+      },
+      {
+       "file": "vector_databases.docx",
+       "score": 0.274
+      },
+      {
+       "file": "llm_prompting.docx",
+       "score": 0.264
+      }
+     ],
+     "hit@1": 1.0,
+     "recall@1": 0.5,
+     "hit@3": 1.0,
+     "recall@3": 0.5,
+     "hit@5": 1.0,
+     "recall@5": 0.5,
+     "rr": 1.0,
+     "refused": true,
+     "answer": "",
+     "contexts": [
+      "It was proposed in 2022 by Yao and colleagues.\n\nMemory Agent memory is divided into short-term memory, which is the current conversation context, and long-term memory, which is stored externally such as in a vector database.",
+      "Few-shot prompting includes a few worked examples in the prompt, while zero-shot prompting gives only the instruction. Chain-of-thought prompting asks the model to reason step by step.",
+      "Legacy Chunking Notes (2021) Older guidance Older guidance from 2021 recommends an overlap of 25 percent between consecutive chunks and a fixed chunk size of 256 tokens. This guidance predates modern long-context embedding models.",
+      "FAISS is a similarity search library created by Meta. It is fast but is a library rather than a database, so persistence and metadata filtering must be built by the developer. Pinecone is a fully managed hosted vector database.",
+      "Prompt injection is an attack where text inside the input tries to override the system instructions. Documents retrieved for RAG must be treated as untrusted data, and delimiters help separate them from instructions."
+     ],
+     "correct_behaviour": 0.0
+    },
+    {
+     "id": "q21",
+     "type": "unanswerable",
+     "answerable": false,
+     "top1": 0.06031182309454907,
+     "retrieved": [
+      {
+       "file": "langgraph_notes.docx",
+       "score": 0.06
+      },
+      {
+       "file": "evaluation_metrics.pdf",
+       "score": 0.059
+      },
+      {
+       "file": "chunking_guide.docx",
+       "score": 0.056
+      },
+      {
+       "file": "chunking_guide.docx",
+       "score": 0.038
+      },
+      {
+       "file": "langgraph_notes.docx",
+       "score": 0.038
+      }
+     ],
+     "refused": true,
+     "answer": "",
+     "contexts": [
+      "LangGraph supports checkpointers that persist the state after each step, enabling human-in-the-loop approval and resuming interrupted runs.",
+      "If the first relevant chunk is ranked third, its reciprocal rank is one third.\n\nRAGAS RAGAS is an evaluation framework whose metrics include faithfulness, answer relevancy, context precision and context recall.\n\nFaithfulness checks whether every claim in the answer is supported by the retrieved context.",
+      "Overlap of 10 to 15 percent between consecutive chunks helps preserve sentences that fall on a boundary. For a 700 token chunk this means roughly 70 to 100 tokens of overlap.",
+      "A common starting point for chunk size is between 500 and 800 tokens. Chunks that are too small lose context, while chunks that are too large mix unrelated topics and dilute the embedding.",
+      "LangGraph is a library for building stateful agent workflows as graphs. Each node is a function that reads and updates a shared state, and edges define which node runs next.\n\nConditional edges let the graph choose the next node based on the state, which makes loops and branching possible."
+     ],
+     "correct_behaviour": 1.0
+    },
+    {
+     "id": "q22",
+     "type": "unanswerable",
+     "answerable": false,
+     "top1": 0.3297556247092621,
+     "retrieved": [
+      {
+       "file": "vector_databases.docx",
+       "score": 0.33
+      },
+      {
+       "file": "agentic_ai_overview.pdf",
+       "score": 0.243
+      },
+      {
+       "file": "vector_databases.docx",
+       "score": 0.214
+      },
+      {
+       "file": "evaluation_metrics.pdf",
+       "score": 0.197
+      },
+      {
+       "file": "chunking_guide.docx",
+       "score": 0.136
+      }
+     ],
+     "refused": true,
+     "answer": "",
+     "contexts": [
+      "Qdrant is an open source vector database written in Rust. It stores a payload alongside every vector and supports filtering on payload fields during search.\n\nQdrant uses the HNSW algorithm, Hierarchical Navigable Small World graphs, for approximate nearest neighbour search.",
+      "It was proposed in 2022 by Yao and colleagues.\n\nMemory Agent memory is divided into short-term memory, which is the current conversation context, and long-term memory, which is stored externally such as in a vector database.",
+      "FAISS is a similarity search library created by Meta. It is fast but is a library rather than a database, so persistence and metadata filtering must be built by the developer. Pinecone is a fully managed hosted vector database.",
+      "Evaluation Metrics Retrieval metrics Hit Rate at K is the fraction of queries for which at least one relevant item appears in the top K results.\n\nRecall at K is the fraction of all relevant items found in the top K.\n\nMRR Mean Reciprocal Rank (MRR) averages 1 divided by the rank of the first relevant result across all queries.",
+      "A common starting point for chunk size is between 500 and 800 tokens. Chunks that are too small lose context, while chunks that are too large mix unrelated topics and dilute the embedding."
+     ],
+     "correct_behaviour": 1.0
+    },
+    {
+     "id": "q23",
+     "type": "unanswerable",
+     "answerable": false,
+     "top1": 0.15166374790298104,
+     "retrieved": [
+      {
+       "file": "llm_prompting.docx",
+       "score": 0.152
+      },
+      {
+       "file": "agentic_ai_overview.pdf",
+       "score": 0.115
+      },
+      {
+       "file": "evaluation_metrics.pdf",
+       "score": 0.1
+      },
+      {
+       "file": "vector_databases.docx",
+       "score": 0.069
+      },
+      {
+       "file": "legacy_chunking_notes.pdf",
+       "score": 0.06
+      }
+     ],
+     "refused": true,
+     "answer": "",
+     "contexts": [
+      "Temperature controls randomness in generation. A temperature of 0 makes output nearly deterministic, which is preferred for factual question answering.",
+      "It was proposed in 2022 by Yao and colleagues.\n\nMemory Agent memory is divided into short-term memory, which is the current conversation context, and long-term memory, which is stored externally such as in a vector database.",
+      "If the first relevant chunk is ranked third, its reciprocal rank is one third.\n\nRAGAS RAGAS is an evaluation framework whose metrics include faithfulness, answer relevancy, context precision and context recall.\n\nFaithfulness checks whether every claim in the answer is supported by the retrieved context.",
+      "FAISS is a similarity search library created by Meta. It is fast but is a library rather than a database, so persistence and metadata filtering must be built by the developer. Pinecone is a fully managed hosted vector database.",
+      "Legacy Chunking Notes (2021) Older guidance Older guidance from 2021 recommends an overlap of 25 percent between consecutive chunks and a fixed chunk size of 256 tokens. This guidance predates modern long-context embedding models."
+     ],
+     "correct_behaviour": 1.0
+    },
+    {
+     "id": "q24",
+     "type": "unanswerable",
+     "answerable": false,
+     "top1": 0.2515913833261082,
+     "retrieved": [
+      {
+       "file": "vector_databases.docx",
+       "score": 0.252
+      },
+      {
+       "file": "python_async.docx",
+       "score": 0.2
+      },
+      {
+       "file": "legacy_chunking_notes.pdf",
+       "score": 0.198
+      },
+      {
+       "file": "chunking_guide.docx",
+       "score": 0.197
+      },
+      {
+       "file": "chunking_guide.docx",
+       "score": 0.194
+      }
+     ],
+     "refused": true,
+     "answer": "",
+     "contexts": [
+      "Qdrant is an open source vector database written in Rust. It stores a payload alongside every vector and supports filtering on payload fields during search.\n\nQdrant uses the HNSW algorithm, Hierarchical Navigable Small World graphs, for approximate nearest neighbour search.",
+      "asyncio.gather runs several awaitables concurrently and returns their results in order. It suits I/O-bound work such as calling external APIs.\n\nAn asyncio.Semaphore limits how many tasks may run at the same time, which is useful to respect API rate limits.",
+      "Legacy Chunking Notes (2021) Older guidance Older guidance from 2021 recommends an overlap of 25 percent between consecutive chunks and a fixed chunk size of 256 tokens. This guidance predates modern long-context embedding models.",
+      "Overlap of 10 to 15 percent between consecutive chunks helps preserve sentences that fall on a boundary. For a 700 token chunk this means roughly 70 to 100 tokens of overlap.",
+      "Method: Fixed-size; Description: splits the text every N tokens; Best for: simple logs.\nMethod: Recursive; Description: tries headings, then paragraphs, then sentences; Best for: general documents.\nMethod: Semantic; Description: splits where the topic changes; Best for: long essays."
+     ],
+     "correct_behaviour": 1.0
+    },
+    {
+     "id": "q25",
+     "type": "unanswerable",
+     "answerable": false,
+     "top1": 0.3720831892003439,
+     "retrieved": [
+      {
+       "file": "embeddings_and_vectors.pdf",
+       "score": 0.372
+      },
+      {
+       "file": "agentic_ai_overview.pdf",
+       "score": 0.359
+      },
+      {
+       "file": "vector_databases.docx",
+       "score": 0.333
+      },
+      {
+       "file": "fastapi_guide.pdf",
+       "score": 0.325
+      },
+      {
+       "file": "python_basics.pdf",
+       "score": 0.321
+      }
+     ],
+     "refused": true,
+     "answer": "I could not find sufficient information in the uploaded documents to answer this question.",
+     "contexts": [
+      "Embeddings and Vectors Embedding models An embedding model maps text to a dense vector so that texts with similar meaning are close together.\n\nThe model all-MiniLM-L6-v2 produces vectors with 384 dimensions, while OpenAI text-embedding-3-small produces 1536 dimensions by default.\n\nCosine similarity Cosine similarity measures the angle between two vectors and ranges from -1 to 1.",
+      "It was proposed in 2022 by Yao and colleagues.\n\nMemory Agent memory is divided into short-term memory, which is the current conversation context, and long-term memory, which is stored externally such as in a vector database.",
+      "FAISS is a similarity search library created by Meta. It is fast but is a library rather than a database, so persistence and metadata filtering must be built by the developer. Pinecone is a fully managed hosted vector database.",
+      "FastAPI Guide Overview FastAPI is a modern Python web framework built on Starlette for the web parts and Pydantic for data validation. It generates interactive OpenAPI documentation automatically at the /docs path.\nUploads and dependencies File uploads use the UploadFile class and multipart/form-data. Dependency injection with Depends shares logic such as authentication across routes.\nValidation errors FastAPI returns HTTP 422 Unprocessable Entity when request data fails Pydantic validation.",
+      "It is applied with the @ syntax above the function definition.\n\nThe GIL The Global Interpreter Lock (GIL) in CPython allows only one thread to execute Python bytecode at a time, so CPU-bound programs use multiprocessing for true parallelism."
+     ],
+     "correct_behaviour": 1.0
+    },
+    {
+     "id": "q26",
+     "type": "contradictory",
+     "answerable": true,
+     "top1": 0.7300853731808701,
+     "retrieved": [
+      {
+       "file": "chunking_guide.docx",
+       "score": 0.73
+      },
+      {
+       "file": "chunking_guide.docx",
+       "score": 0.585
+      },
+      {
+       "file": "legacy_chunking_notes.pdf",
+       "score": 0.571
+      },
+      {
+       "file": "evaluation_metrics.pdf",
+       "score": 0.446
+      },
+      {
+       "file": "chunking_guide.docx",
+       "score": 0.386
+      }
+     ],
+     "hit@1": 1.0,
+     "recall@1": 0.5,
+     "hit@3": 1.0,
+     "recall@3": 1.0,
+     "hit@5": 1.0,
+     "recall@5": 1.0,
+     "rr": 1.0,
+     "refused": false,
+     "answer": "The guidance differs: recent recommendations suggest an overlap of 10 to 15 percent between consecutive chunks [S1], whereas older guidance from 2021 advised a 25 percent overlap [S3].",
+     "contexts": [
+      "Overlap of 10 to 15 percent between consecutive chunks helps preserve sentences that fall on a boundary. For a 700 token chunk this means roughly 70 to 100 tokens of overlap.",
+      "A common starting point for chunk size is between 500 and 800 tokens. Chunks that are too small lose context, while chunks that are too large mix unrelated topics and dilute the embedding.",
+      "Legacy Chunking Notes (2021) Older guidance Older guidance from 2021 recommends an overlap of 25 percent between consecutive chunks and a fixed chunk size of 256 tokens. This guidance predates modern long-context embedding models.",
+      "If the first relevant chunk is ranked third, its reciprocal rank is one third.\n\nRAGAS RAGAS is an evaluation framework whose metrics include faithfulness, answer relevancy, context precision and context recall.\n\nFaithfulness checks whether every claim in the answer is supported by the retrieved context.",
+      "Method: Fixed-size; Description: splits the text every N tokens; Best for: simple logs.\nMethod: Recursive; Description: tries headings, then paragraphs, then sentences; Best for: general documents.\nMethod: Semantic; Description: splits where the topic changes; Best for: long essays."
+     ],
+     "correct_behaviour": 1.0,
+     "token_f1": 0.3404255319148936,
+     "faithfulness_proxy": 0.7142857142857143,
+     "citation_accuracy": 1.0,
+     "judge": 1.0,
+     "reference": "The documents conflict: the chunking guide says 10 to 15 percent while the legacy 2021 notes say 25 percent.",
+     "question": "What overlap between consecutive chunks is recommended?"
+    },
+    {
+     "id": "q27",
+     "type": "multilingual",
+     "answerable": true,
+     "top1": 0.6302544522072935,
+     "retrieved": [
+      {
+       "file": "python_basics.pdf",
+       "score": 0.63
+      },
+      {
+       "file": "python_async.docx",
+       "score": 0.389
+      },
+      {
+       "file": "fastapi_guide.pdf",
+       "score": 0.376
+      },
+      {
+       "file": "vector_databases.docx",
+       "score": 0.372
+      },
+      {
+       "file": "python_async.docx",
+       "score": 0.334
+      }
+     ],
+     "hit@1": 1.0,
+     "recall@1": 1.0,
+     "hit@3": 1.0,
+     "recall@3": 1.0,
+     "hit@5": 1.0,
+     "recall@5": 1.0,
+     "rr": 1.0,
+     "refused": false,
+     "answer": "CPython میں GIL (Global Interpreter Lock) صرف ایک تھریڈ کو ایک وقت میں Python بائٹ کوڈ چلانے کی اجازت دیتا ہے، اس لیے CPU‑باؤنڈ پروگرامز حقیقی متوازی عمل کے لیے multiprocessing استعمال کرتے ہیں۔[S1]",
+     "contexts": [
+      "It is applied with the @ syntax above the function definition.\n\nThe GIL The Global Interpreter Lock (GIL) in CPython allows only one thread to execute Python bytecode at a time, so CPU-bound programs use multiprocessing for true parallelism.",
+      "asyncio is the standard library module for asynchronous programming. A function declared with async def returns a coroutine and runs only when awaited or scheduled on the event loop.",
+      "FastAPI Guide Overview FastAPI is a modern Python web framework built on Starlette for the web parts and Pydantic for data validation. It generates interactive OpenAPI documentation automatically at the /docs path.\nUploads and dependencies File uploads use the UploadFile class and multipart/form-data. Dependency injection with Depends shares logic such as authentication across routes.\nValidation errors FastAPI returns HTTP 422 Unprocessable Entity when request data fails Pydantic validation.",
+      "FAISS is a similarity search library created by Meta. It is fast but is a library rather than a database, so persistence and metadata filtering must be built by the developer. Pinecone is a fully managed hosted vector database.",
+      "asyncio.gather runs several awaitables concurrently and returns their results in order. It suits I/O-bound work such as calling external APIs.\n\nAn asyncio.Semaphore limits how many tasks may run at the same time, which is useful to respect API rate limits."
+     ],
+     "correct_behaviour": 1.0,
+     "token_f1": 0.041666666666666664,
+     "faithfulness_proxy": 0.22857142857142856,
+     "citation_accuracy": 1.0,
+     "judge": 1.0,
+     "reference": "It allows only one thread to execute Python bytecode at a time.",
+     "question": "CPython میں GIL کیا کرتا ہے؟"
+    },
+    {
+     "id": "q28",
+     "type": "multilingual",
+     "answerable": true,
+     "top1": 0.6429980123917053,
+     "retrieved": [
+      {
+       "file": "vector_databases.docx",
+       "score": 0.643
+      },
+      {
+       "file": "python_basics.pdf",
+       "score": 0.431
+      },
+      {
+       "file": "vector_databases.docx",
+       "score": 0.381
+      },
+      {
+       "file": "fastapi_guide.pdf",
+       "score": 0.375
+      },
+      {
+       "file": "python_basics.pdf",
+       "score": 0.353
+      }
+     ],
+     "hit@1": 1.0,
+     "recall@1": 1.0,
+     "hit@3": 1.0,
+     "recall@3": 1.0,
+     "hit@5": 1.0,
+     "recall@5": 1.0,
+     "rr": 1.0,
+     "refused": true,
+     "answer": "I could not find sufficient information in the uploaded documents to answer this question.",
+     "contexts": [
+      "Qdrant is an open source vector database written in Rust. It stores a payload alongside every vector and supports filtering on payload fields during search.\n\nQdrant uses the HNSW algorithm, Hierarchical Navigable Small World graphs, for approximate nearest neighbour search.",
+      "It is applied with the @ syntax above the function definition.\n\nThe GIL The Global Interpreter Lock (GIL) in CPython allows only one thread to execute Python bytecode at a time, so CPU-bound programs use multiprocessing for true parallelism.",
+      "FAISS is a similarity search library created by Meta. It is fast but is a library rather than a database, so persistence and metadata filtering must be built by the developer. Pinecone is a fully managed hosted vector database.",
+      "FastAPI Guide Overview FastAPI is a modern Python web framework built on Starlette for the web parts and Pydantic for data validation. It generates interactive OpenAPI documentation automatically at the /docs path.\nUploads and dependencies File uploads use the UploadFile class and multipart/form-data. Dependency injection with Depends shares logic such as authentication across routes.\nValidation errors FastAPI returns HTTP 422 Unprocessable Entity when request data fails Pydantic validation.",
+      "Python Basics Data structures A list is mutable, so items can be added or changed after creation.\n\nA tuple is immutable and cannot be changed once created.\n\nDictionaries store key-value pairs and keys must be hashable.\n\nDecorators A decorator is a function that wraps another function to extend its behaviour without modifying its code.\n\nIt is applied with the @ syntax above the function definition."
+     ],
+     "correct_behaviour": 0.0
+    },
+    {
+     "id": "q29",
+     "type": "multilingual",
+     "answerable": true,
+     "top1": 0.7208773018618255,
+     "retrieved": [
+      {
+       "file": "fastapi_guide.pdf",
+       "score": 0.721
+      },
+      {
+       "file": "vector_databases.docx",
+       "score": 0.4
+      },
+      {
+       "file": "langgraph_notes.docx",
+       "score": 0.347
+      },
+      {
+       "file": "python_async.docx",
+       "score": 0.324
+      },
+      {
+       "file": "agentic_ai_overview.pdf",
+       "score": 0.316
+      }
+     ],
+     "hit@1": 1.0,
+     "recall@1": 1.0,
+     "hit@3": 1.0,
+     "recall@3": 1.0,
+     "hit@5": 1.0,
+     "recall@5": 1.0,
+     "rr": 1.0,
+     "refused": false,
+     "answer": "FastAPI کی خودکار دستاویزات `/docs` راستے پر دستیاب ہوتی ہیں۔ [S1]",
+     "contexts": [
+      "FastAPI Guide Overview FastAPI is a modern Python web framework built on Starlette for the web parts and Pydantic for data validation. It generates interactive OpenAPI documentation automatically at the /docs path.\nUploads and dependencies File uploads use the UploadFile class and multipart/form-data. Dependency injection with Depends shares logic such as authentication across routes.\nValidation errors FastAPI returns HTTP 422 Unprocessable Entity when request data fails Pydantic validation.",
+      "FAISS is a similarity search library created by Meta. It is fast but is a library rather than a database, so persistence and metadata filtering must be built by the developer. Pinecone is a fully managed hosted vector database.",
+      "LangGraph supports checkpointers that persist the state after each step, enabling human-in-the-loop approval and resuming interrupted runs.",
+      "asyncio.gather runs several awaitables concurrently and returns their results in order. It suits I/O-bound work such as calling external APIs.\n\nAn asyncio.Semaphore limits how many tasks may run at the same time, which is useful to respect API rate limits.",
+      "It was proposed in 2022 by Yao and colleagues.\n\nMemory Agent memory is divided into short-term memory, which is the current conversation context, and long-term memory, which is stored externally such as in a vector database."
+     ],
+     "correct_behaviour": 1.0,
+     "token_f1": 0.13333333333333333,
+     "faithfulness_proxy": 0.2,
+     "citation_accuracy": 1.0,
+     "judge": 1.0,
+     "reference": "At the /docs path.",
+     "question": "FastAPI کی خودکار دستاویزات کس راستے پر دستیاب ہوتی ہیں؟"
+    }
+   ],
+   "threshold_sweep": [
+    {
+     "threshold": 0.1,
+     "answerable_pass_rate": 1.0,
+     "unanswerable_refuse_rate": 0.2,
+     "balanced_accuracy": 0.6
+    },
+    {
+     "threshold": 0.15,
+     "answerable_pass_rate": 1.0,
+     "unanswerable_refuse_rate": 0.2,
+     "balanced_accuracy": 0.6
+    },
+    {
+     "threshold": 0.2,
+     "answerable_pass_rate": 1.0,
+     "unanswerable_refuse_rate": 0.4,
+     "balanced_accuracy": 0.7
+    },
+    {
+     "threshold": 0.25,
+     "answerable_pass_rate": 1.0,
+     "unanswerable_refuse_rate": 0.4,
+     "balanced_accuracy": 0.7
+    },
+    {
+     "threshold": 0.3,
+     "answerable_pass_rate": 1.0,
+     "unanswerable_refuse_rate": 0.6,
+     "balanced_accuracy": 0.8
+    },
+    {
+     "threshold": 0.35,
+     "answerable_pass_rate": 0.958,
+     "unanswerable_refuse_rate": 0.8,
+     "balanced_accuracy": 0.879
+    },
+    {
+     "threshold": 0.4,
+     "answerable_pass_rate": 0.958,
+     "unanswerable_refuse_rate": 1.0,
+     "balanced_accuracy": 0.979
+    },
+    {
+     "threshold": 0.45,
+     "answerable_pass_rate": 0.958,
+     "unanswerable_refuse_rate": 1.0,
+     "balanced_accuracy": 0.979
+    },
+    {
+     "threshold": 0.5,
+     "answerable_pass_rate": 0.833,
+     "unanswerable_refuse_rate": 1.0,
+     "balanced_accuracy": 0.917
+    },
+    {
+     "threshold": 0.55,
+     "answerable_pass_rate": 0.792,
+     "unanswerable_refuse_rate": 1.0,
+     "balanced_accuracy": 0.896
+    },
+    {
+     "threshold": 0.6,
+     "answerable_pass_rate": 0.625,
+     "unanswerable_refuse_rate": 1.0,
+     "balanced_accuracy": 0.812
+    },
+    {
+     "threshold": 0.65,
+     "answerable_pass_rate": 0.375,
+     "unanswerable_refuse_rate": 1.0,
+     "balanced_accuracy": 0.688
+    },
+    {
+     "threshold": 0.7,
+     "answerable_pass_rate": 0.333,
+     "unanswerable_refuse_rate": 1.0,
+     "balanced_accuracy": 0.667
+    },
+    {
+     "threshold": 0.75,
+     "answerable_pass_rate": 0.167,
+     "unanswerable_refuse_rate": 1.0,
+     "balanced_accuracy": 0.583
+    },
+    {
+     "threshold": 0.8,
+     "answerable_pass_rate": 0.0,
+     "unanswerable_refuse_rate": 1.0,
+     "balanced_accuracy": 0.5
+    },
+    {
+     "threshold": 0.85,
+     "answerable_pass_rate": 0.0,
+     "unanswerable_refuse_rate": 1.0,
+     "balanced_accuracy": 0.5
+    },
+    {
+     "threshold": 0.9,
+     "answerable_pass_rate": 0.0,
+     "unanswerable_refuse_rate": 1.0,
+     "balanced_accuracy": 0.5
+    }
+   ],
+   "overall": {
+    "hit@1": 0.9167,
+    "hit@3": 1.0,
+    "hit@5": 1.0,
+    "recall@1": 0.875,
+    "recall@3": 0.9792,
+    "recall@5": 0.9792,
+    "mrr": 0.9583,
+    "token_f1": 0.3867,
+    "faithfulness_proxy": 0.6308,
+    "citation_accuracy": 1.0,
+    "judge": 1.0,
+    "unanswerable_refusal_rate": 1.0,
+    "answerable_answered_rate": 0.625
+   },
+   "by_type": {
+    "contradictory": {
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@5": 1.0,
+     "recall@1": 0.5,
+     "recall@3": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "token_f1": 0.3404,
+     "faithfulness_proxy": 0.7143,
+     "citation_accuracy": 1.0,
+     "judge": 1.0
+    },
+    "direct": {
+     "hit@1": 0.9,
+     "hit@3": 1.0,
+     "hit@5": 1.0,
+     "recall@1": 0.9,
+     "recall@3": 1.0,
+     "recall@5": 1.0,
+     "mrr": 0.95,
+     "token_f1": 0.5006,
+     "faithfulness_proxy": 0.8131,
+     "citation_accuracy": 1.0,
+     "judge": 1.0
+    },
+    "multi_part": {
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@5": 1.0,
+     "recall@1": 0.9,
+     "recall@3": 0.9,
+     "recall@5": 0.9,
+     "mrr": 1.0,
+     "token_f1": 0.5541,
+     "faithfulness_proxy": 0.7433,
+     "citation_accuracy": 1.0,
+     "judge": 1.0
+    },
+    "multilingual": {
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@5": 1.0,
+     "recall@1": 1.0,
+     "recall@3": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "token_f1": 0.0875,
+     "faithfulness_proxy": 0.2143,
+     "citation_accuracy": 1.0,
+     "judge": 1.0
+    },
+    "reworded": {
+     "hit@1": 0.8,
+     "hit@3": 1.0,
+     "hit@5": 1.0,
+     "recall@1": 0.8,
+     "recall@3": 1.0,
+     "recall@5": 1.0,
+     "mrr": 0.9,
+     "token_f1": 0.2243,
+     "faithfulness_proxy": 0.3805,
+     "citation_accuracy": 1.0,
+     "judge": 1.0
+    }
+   }
+  }
+ ]
+}

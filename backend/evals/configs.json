@@ -1,0 +1,17 @@
+[
+  {
+    "name": "A_500_75",
+    "chunk_size": 500,
+    "overlap": 75
+  },
+  {
+    "name": "B_700_100",
+    "chunk_size": 700,
+    "overlap": 100
+  },
+  {
+    "name": "C_300_50",
+    "chunk_size": 300,
+    "overlap": 50
+  }
+]

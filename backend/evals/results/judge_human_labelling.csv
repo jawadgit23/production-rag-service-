@@ -1,0 +1,16 @@
+id,question,reference,answer,judge,human
+q15,Why are RAG answers easier to verify than plain LLM answers?,Because they are traceable through citations to retrieved text.,"RAG answers are easier to verify because they are grounded in retrieved passages and include citations, making the information traceable and less prone to hallucinations. [S1]",1,1
+q17,Define hit rate at K and recall at K.,Hit rate at K is the fraction of queries with at least one relevant item in the top K; recall at K is the fraction of all relevant items found in the top K.,"Hit Rate at K is the fraction of queries for which at least one relevant item appears in the top K results. [S1]  
+Recall at K is the fraction of all relevant items found in the top K. [S1]",1,1
+q28,ما هي لغة البرمجة التي كُتبت بها قاعدة بيانات Qdrant؟,Rust.,لغة البرمجة التي كُتبت بها قاعدة بيانات Qdrant هي Rust. [S1],1,1
+q19,What are few-shot prompting and chain-of-thought prompting?,Few-shot includes a few worked examples in the prompt; chain-of-thought asks the model to reason step by step.,"Few‑shot prompting includes a few worked examples in the prompt, while chain‑of‑thought prompting asks the model to reason step by step. [S1]",1,1
+q07,At which path does FastAPI serve its automatic documentation?,At the /docs path.,The automatic documentation is served at the **/docs** path. [S1],1,1
+q03,What language is Qdrant written in?,Rust.,Qdrant is written in Rust. [S1],1,1
+q09,What does a LangGraph checkpointer do?,"It persists the state after each step, enabling human-in-the-loop approval and resuming interrupted runs.","A LangGraph checkpointer persists the workflow state after each step, allowing human‑in‑the‑loop approval and the ability to resume interrupted runs. [S1]",1,1
+q26,What overlap between consecutive chunks is recommended?,The documents conflict: the chunking guide says 10 to 15 percent while the legacy 2021 notes say 25 percent.,Recommended overlap is 10 % to 15 % between consecutive chunks. [S1],0,0
+q13,How can I stop too many concurrent tasks from hammering a rate-limited API in asyncio?,Use an asyncio.Semaphore to limit how many tasks run at the same time.,"Use an `asyncio.Semaphore` to cap the number of concurrent API calls.  
+Wrap each request in an `async with semaphore:` block (or acquire/release manually) so that only the allowed number of tasks run at once, preventing the rate‑limited API from being hammered.  
+[S1]",1,1
+q01,Who introduced RAG and when?,Patrick Lewis and colleagues at Facebook AI Research introduced RAG in 2020.,Patrick Lewis and colleagues at Facebook AI Research introduced RAG in 2020. [S1],1,1
+q11,Which similarity-search library did Meta create and what is its limitation?,"FAISS; it is a library rather than a database, so persistence and metadata filtering must be built by the developer.","FAISS, a similarity‑search library created by Meta, is fast but is only a library rather than a full database, so persistence and metadata filtering must be implemented by the developer. [S1]",1,1
+q05,What does the GIL do in CPython?,It allows only one thread to execute Python bytecode at a time.,"The GIL in CPython allows only one thread to execute Python bytecode at a time, so CPU‑bound programs use multiprocessing for true parallelism. [S1]",1,1

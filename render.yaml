@@ -1,0 +1,14 @@
+# Render.com blueprint (Docker web service). Set secrets in the dashboard.
+services:
+  - type: web
+    name: production-rag-service
+    runtime: docker
+    plan: starter
+    disk: {name: data, mountPath: /data, sizeGB: 2}
+    envVars:
+      - {key: PROVIDER, value: gemini}
+      - {key: GEMINI_API_KEY, sync: false}
+      - {key: JWT_SECRET, generateValue: true}
+      - {key: QDRANT_PATH, value: /data/qdrant}
+      - {key: DATABASE_PATH, value: /data/app.db}
+      - {key: UPLOAD_DIR, value: /data/uploads}

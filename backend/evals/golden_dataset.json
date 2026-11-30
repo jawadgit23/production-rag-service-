@@ -1,0 +1,369 @@
+[
+ {
+  "id": "q01",
+  "type": "direct",
+  "question": "Who introduced RAG and when?",
+  "reference_answer": "Patrick Lewis and colleagues at Facebook AI Research introduced RAG in 2020.",
+  "answerable": true,
+  "source_documents": [
+   "rag_fundamentals.pdf"
+  ],
+  "evidence": [
+   "introduced in 2020"
+  ]
+ },
+ {
+  "id": "q02",
+  "type": "direct",
+  "question": "How many dimensions does all-MiniLM-L6-v2 produce?",
+  "reference_answer": "384 dimensions.",
+  "answerable": true,
+  "source_documents": [
+   "embeddings_and_vectors.pdf"
+  ],
+  "evidence": [
+   "384 dimensions"
+  ]
+ },
+ {
+  "id": "q03",
+  "type": "direct",
+  "question": "What language is Qdrant written in?",
+  "reference_answer": "Rust.",
+  "answerable": true,
+  "source_documents": [
+   "vector_databases.docx"
+  ],
+  "evidence": [
+   "written in Rust"
+  ]
+ },
+ {
+  "id": "q04",
+  "type": "direct",
+  "question": "Which algorithm does Qdrant use for approximate nearest neighbour search?",
+  "reference_answer": "The HNSW algorithm (Hierarchical Navigable Small World graphs).",
+  "answerable": true,
+  "source_documents": [
+   "vector_databases.docx"
+  ],
+  "evidence": [
+   "HNSW algorithm"
+  ]
+ },
+ {
+  "id": "q05",
+  "type": "direct",
+  "question": "What does the GIL do in CPython?",
+  "reference_answer": "It allows only one thread to execute Python bytecode at a time.",
+  "answerable": true,
+  "source_documents": [
+   "python_basics.pdf"
+  ],
+  "evidence": [
+   "only one thread to execute"
+  ]
+ },
+ {
+  "id": "q06",
+  "type": "direct",
+  "question": "What does asyncio.gather do?",
+  "reference_answer": "It runs several awaitables concurrently and returns their results in order.",
+  "answerable": true,
+  "source_documents": [
+   "python_async.docx"
+  ],
+  "evidence": [
+   "runs several awaitables concurrently"
+  ]
+ },
+ {
+  "id": "q07",
+  "type": "direct",
+  "question": "At which path does FastAPI serve its automatic documentation?",
+  "reference_answer": "At the /docs path.",
+  "answerable": true,
+  "source_documents": [
+   "fastapi_guide.pdf"
+  ],
+  "evidence": [
+   "at the /docs path"
+  ]
+ },
+ {
+  "id": "q08",
+  "type": "direct",
+  "question": "What is the reciprocal rank if the first relevant chunk is ranked third?",
+  "reference_answer": "One third.",
+  "answerable": true,
+  "source_documents": [
+   "evaluation_metrics.pdf"
+  ],
+  "evidence": [
+   "its reciprocal rank is one third"
+  ]
+ },
+ {
+  "id": "q09",
+  "type": "direct",
+  "question": "What does a LangGraph checkpointer do?",
+  "reference_answer": "It persists the state after each step, enabling human-in-the-loop approval and resuming interrupted runs.",
+  "answerable": true,
+  "source_documents": [
+   "langgraph_notes.docx"
+  ],
+  "evidence": [
+   "persist the state after each step"
+  ]
+ },
+ {
+  "id": "q10",
+  "type": "direct",
+  "question": "What temperature is preferred for factual question answering?",
+  "reference_answer": "A temperature of 0, which makes output nearly deterministic.",
+  "answerable": true,
+  "source_documents": [
+   "llm_prompting.docx"
+  ],
+  "evidence": [
+   "temperature of 0"
+  ]
+ },
+ {
+  "id": "q11",
+  "type": "reworded",
+  "question": "Which similarity-search library did Meta create and what is its limitation?",
+  "reference_answer": "FAISS; it is a library rather than a database, so persistence and metadata filtering must be built by the developer.",
+  "answerable": true,
+  "source_documents": [
+   "vector_databases.docx"
+  ],
+  "evidence": [
+   "similarity search library created by Meta"
+  ]
+ },
+ {
+  "id": "q12",
+  "type": "reworded",
+  "question": "If I swap my embedding model, what must I do with the vectors I already stored?",
+  "reference_answer": "Every stored chunk has to be re-embedded.",
+  "answerable": true,
+  "source_documents": [
+   "embeddings_and_vectors.pdf"
+  ],
+  "evidence": [
+   "has to be re-embedded"
+  ]
+ },
+ {
+  "id": "q13",
+  "type": "reworded",
+  "question": "How can I stop too many concurrent tasks from hammering a rate-limited API in asyncio?",
+  "reference_answer": "Use an asyncio.Semaphore to limit how many tasks run at the same time.",
+  "answerable": true,
+  "source_documents": [
+   "python_async.docx"
+  ],
+  "evidence": [
+   "Semaphore limits how many tasks"
+  ]
+ },
+ {
+  "id": "q14",
+  "type": "reworded",
+  "question": "What is the difference between mutable lists and tuples in Python?",
+  "reference_answer": "A list is mutable; a tuple is immutable and cannot be changed once created.",
+  "answerable": true,
+  "source_documents": [
+   "python_basics.pdf"
+  ],
+  "evidence": [
+   "A tuple is immutable"
+  ]
+ },
+ {
+  "id": "q15",
+  "type": "reworded",
+  "question": "Why are RAG answers easier to verify than plain LLM answers?",
+  "reference_answer": "Because they are traceable through citations to retrieved text.",
+  "answerable": true,
+  "source_documents": [
+   "rag_fundamentals.pdf"
+  ],
+  "evidence": [
+   "traceable through citations"
+  ]
+ },
+ {
+  "id": "q16",
+  "type": "multi_part",
+  "question": "What do nodes and edges represent in LangGraph, and what do conditional edges allow?",
+  "reference_answer": "Nodes are functions that read and update a shared state; edges define which node runs next; conditional edges choose the next node based on state, enabling loops and branching.",
+  "answerable": true,
+  "source_documents": [
+   "langgraph_notes.docx"
+  ],
+  "evidence": [
+   "shared state",
+   "Conditional edges let the graph"
+  ]
+ },
+ {
+  "id": "q17",
+  "type": "multi_part",
+  "question": "Define hit rate at K and recall at K.",
+  "reference_answer": "Hit rate at K is the fraction of queries with at least one relevant item in the top K; recall at K is the fraction of all relevant items found in the top K.",
+  "answerable": true,
+  "source_documents": [
+   "evaluation_metrics.pdf"
+  ],
+  "evidence": [
+   "at least one relevant item",
+   "all relevant items"
+  ]
+ },
+ {
+  "id": "q18",
+  "type": "multi_part",
+  "question": "What are the two workflows of a RAG application and what does each do?",
+  "reference_answer": "Ingestion extracts, chunks, embeds and stores; the query workflow embeds the question, retrieves similar chunks and answers from that evidence.",
+  "answerable": true,
+  "source_documents": [
+   "rag_fundamentals.pdf"
+  ],
+  "evidence": [
+   "ingestion workflow extracts text",
+   "query workflow embeds"
+  ]
+ },
+ {
+  "id": "q19",
+  "type": "multi_part",
+  "question": "What are few-shot prompting and chain-of-thought prompting?",
+  "reference_answer": "Few-shot includes a few worked examples in the prompt; chain-of-thought asks the model to reason step by step.",
+  "answerable": true,
+  "source_documents": [
+   "llm_prompting.docx"
+  ],
+  "evidence": [
+   "Few-shot prompting includes",
+   "step by step"
+  ]
+ },
+ {
+  "id": "q20",
+  "type": "multi_part",
+  "question": "How does the ReAct pattern work and who proposed it?",
+  "reference_answer": "It interleaves reasoning traces with actions; proposed in 2022 by Yao and colleagues.",
+  "answerable": true,
+  "source_documents": [
+   "agentic_ai_overview.pdf"
+  ],
+  "evidence": [
+   "interleaves reasoning traces",
+   "2022 by Yao"
+  ]
+ },
+ {
+  "id": "q21",
+  "type": "unanswerable",
+  "question": "What is the capital of France?",
+  "reference_answer": "Not answerable from the corpus.",
+  "answerable": false,
+  "source_documents": [],
+  "evidence": []
+ },
+ {
+  "id": "q22",
+  "type": "unanswerable",
+  "question": "How much does a Qdrant Cloud subscription cost per month?",
+  "reference_answer": "Not answerable from the corpus.",
+  "answerable": false,
+  "source_documents": [],
+  "evidence": []
+ },
+ {
+  "id": "q23",
+  "type": "unanswerable",
+  "question": "Who won the 2022 FIFA World Cup?",
+  "reference_answer": "Not answerable from the corpus.",
+  "answerable": false,
+  "source_documents": [],
+  "evidence": []
+ },
+ {
+  "id": "q24",
+  "type": "unanswerable",
+  "question": "How do I configure Kubernetes horizontal pod autoscaling?",
+  "reference_answer": "Not answerable from the corpus.",
+  "answerable": false,
+  "source_documents": [],
+  "evidence": []
+ },
+ {
+  "id": "q25",
+  "type": "unanswerable",
+  "question": "Which GPU is best for training large language models?",
+  "reference_answer": "Not answerable from the corpus.",
+  "answerable": false,
+  "source_documents": [],
+  "evidence": []
+ },
+ {
+  "id": "q26",
+  "type": "contradictory",
+  "question": "What overlap between consecutive chunks is recommended?",
+  "reference_answer": "The documents conflict: the chunking guide says 10 to 15 percent while the legacy 2021 notes say 25 percent.",
+  "answerable": true,
+  "source_documents": [
+   "chunking_guide.docx",
+   "legacy_chunking_notes.pdf"
+  ],
+  "evidence": [
+   "10 to 15 percent",
+   "25 percent"
+  ]
+ },
+ {
+  "id": "q27",
+  "type": "multilingual",
+  "question": "CPython میں GIL کیا کرتا ہے؟",
+  "reference_answer": "It allows only one thread to execute Python bytecode at a time.",
+  "answerable": true,
+  "source_documents": [
+   "python_basics.pdf"
+  ],
+  "evidence": [
+   "only one thread to execute"
+  ],
+  "language": "ur"
+ },
+ {
+  "id": "q28",
+  "type": "multilingual",
+  "question": "ما هي لغة البرمجة التي كُتبت بها قاعدة بيانات Qdrant؟",
+  "reference_answer": "Rust.",
+  "answerable": true,
+  "source_documents": [
+   "vector_databases.docx"
+  ],
+  "evidence": [
+   "written in Rust"
+  ],
+  "language": "ar"
+ },
+ {
+  "id": "q29",
+  "type": "multilingual",
+  "question": "FastAPI کی خودکار دستاویزات کس راستے پر دستیاب ہوتی ہیں؟",
+  "reference_answer": "At the /docs path.",
+  "answerable": true,
+  "source_documents": [
+   "fastapi_guide.pdf"
+  ],
+  "evidence": [
+   "at the /docs path"
+  ],
+  "language": "ur"
+ }
+]
