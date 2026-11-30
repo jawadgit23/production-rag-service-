@@ -9,7 +9,6 @@ from .deps import qa_service, rate_limited_user
 
 router = APIRouter(prefix="/api/chat", tags=["chat"])
 
-
 @router.post(
     "/ask", response_model=AskResponse, summary="Ask a question about your documents",
     responses={400: {"model": ErrorResponse, "description": "Blocked by a guardrail"},
