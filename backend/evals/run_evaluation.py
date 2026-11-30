@@ -1,5 +1,4 @@
 """One-command reproducible evaluation: ``python -m evals.run_evaluation``.
-
 For every configuration in ``configs.json`` it ingests the corpus into a fresh
 in-memory Qdrant collection, measures retrieval (Hit@K, Recall@K, MRR), sweeps
 the similarity threshold, and (optionally) evaluates generated answers.
