@@ -1,5 +1,4 @@
 """Input, document and output guardrails.
-
 Pattern matching is only ONE layer: the prompt separates instructions from
 untrusted context, access control is enforced server-side, and the output
 validator checks citations and leaks. No guardrail is a perfect guarantee.
@@ -7,7 +6,6 @@ validator checks citations and leaks. No guardrail is a perfect guarantee.
 from __future__ import annotations
 
 import re
-
 from .errors import GuardrailBlocked, Unprocessable
 
 _INJECTION = [
