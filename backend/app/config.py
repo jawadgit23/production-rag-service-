@@ -5,10 +5,11 @@ Secrets (API keys, JWT secret) are read from environment variables or a local
 """
 from __future__ import annotations
 
+import secrets
 from functools import lru_cache
 from typing import Literal
 
-from pydantic import SecretStr
+from pydantic import SecretStr, model_validator
 from pydantic_settings import BaseSettings, SettingsConfigDict
 
 
@@ -56,6 +57,15 @@ class Settings(BaseSettings):
     langfuse_host: str = "https://cloud.langfuse.com"
     ragas_judge_model: str = "gemini-2.5-flash"  # LLM used by RAGAS / LLM-as-judge
 
+    # --- Agentic web search (Assignment 07) --------------------------------
+    # The LLM decides through tool calling whether to call `web_search`. Needs a tool-calling LLM
+    # (Groq) and a Tavily key; without them the tool is simply not offered.
+    tavily_api_key: SecretStr | None = None
+    tavily_base_url: str = "https://api.tavily.com"
+    web_search_enabled: bool = True
+    web_search_max_results: int = 5
+    web_search_snippet_chars: int = 600
+
     # --- External-call resilience ---------------------------------------
     # Client-side throttle for LLM calls (0 = off). Free Gemini tier is ~15/min: use 12.
     llm_requests_per_minute: int = 0
@@ -97,11 +107,28 @@ class Settings(BaseSettings):
     max_question_chars: int = 1000
 
     # --- Security --------------------------------------------------------
-    jwt_secret: SecretStr = SecretStr("dev-only-change-me")
+    # No hard-coded default. Set JWT_SECRET in the environment (required when ENVIRONMENT=production);
+    # in development a random per-process secret is generated (sessions end when the server restarts).
+    jwt_secret: SecretStr | None = None
     jwt_algorithm: str = "HS256"
     jwt_expire_minutes: int = 720
     rate_limit_requests: int = 30
     rate_limit_window_seconds: int = 60
+
+    @model_validator(mode="after")
+    def _ensure_jwt_secret(self) -> "Settings":
+        placeholder = {"", "change-me", "changeme", "dev-only-change-me"}
+        value = self.jwt_secret.get_secret_value() if self.jwt_secret else ""
+        if value in placeholder or len(value) < 16:
+            if self.environment == "production":
+                raise ValueError("JWT_SECRET must be set to a long random value in production (e.g. `openssl rand -hex 32`).")
+            self.jwt_secret = SecretStr(secrets.token_urlsafe(32))  # dev only: random per process
+        return self
+
+    @property
+    def agent_active(self) -> bool:
+        """True when the tool-calling web-search agent can run."""
+        return self.effective_llm_provider == "groq" and self.web_search_enabled and self.tavily_api_key is not None
 
     @property
     def effective_llm_provider(self) -> str:

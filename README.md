@@ -75,3 +75,20 @@ backend/evals/      golden_dataset.json, metrics.py, run_evaluation.py, configs.
 backend/tests/      unit + API tests          backend/notebooks/  6 pipeline notebooks
 frontend/           React + Vite + Tailwind   DESIGN.md · EVAL.md · AI_USAGE.md
 ```
+
+## Agentic web search (Assignment 07, branch `feature/web-search-agent`)
+The service can answer from the web when your documents are not enough, and **the LLM decides** whether to search, through tool calling (Groq function calling with a `web_search` tool backed by Tavily). No threshold, keyword list or `if` statement makes that decision.
+
+| Situation | What happens |
+|---|---|
+| Documents can answer | Answer with `[S1]` document citations; no web search |
+| Documents cannot answer | The model calls `web_search`; the answer is labelled **"From the web (not from your documents)"** and cites `[W1]` URLs |
+| Neither can answer | "I could not find this in your documents or on the web." |
+
+**Setup:** create a free key at tavily.com and add `TAVILY_API_KEY=tvly-...` to `backend/.env` (with `PROVIDER=groq`). Without the key the tool is not offered and the app behaves exactly as before.
+
+**API:** `POST /api/chat/ask` now also returns `answer_source` (`documents` | `web` | `both` | `none`), `tools_used`, `web_sources` (title, URL, snippet, `cited`), `web_search_ms` and `web_results_filtered`. Document `citations` and `web_sources` are always separate. The frontend shows a source badge, the tool trace and a **Web sources** panel next to the retrieved passages.
+
+**Safety:** web results are untrusted data. HTML is stripped, only `http(s)` URLs are kept, and any result containing instruction-like text (prompt injection) is dropped before the model sees it. At most one search is allowed per question.
+
+**Evaluate:** `python -m evals.run_agent_eval` runs the 12 new questions (5 documents-only, 5 web, 2 neither) and reports routing accuracy and the extra latency of a web search (see `EVAL.md`). One run uses about two model calls per web question, so mind Groq's daily token limit.

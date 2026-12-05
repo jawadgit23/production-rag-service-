@@ -1,4 +1,5 @@
 """Input, document and output guardrails.
+
 Pattern matching is only ONE layer: the prompt separates instructions from
 untrusted context, access control is enforced server-side, and the output
 validator checks citations and leaks. No guardrail is a perfect guarantee.
@@ -6,6 +7,7 @@ validator checks citations and leaks. No guardrail is a perfect guarantee.
 from __future__ import annotations
 
 import re
+
 from .errors import GuardrailBlocked, Unprocessable
 
 _INJECTION = [
@@ -63,6 +65,11 @@ def scan_document_text(text: str) -> list[str]:
     """
     hits = [p.pattern for p in _INJ_RE + _JB_RE if p.search(text)]
     return ["Document contains instruction-like text; it will be treated as data only."] if hits else []
+
+
+def contains_injection(text: str) -> bool:
+    """True if text (e.g. a web search result) contains instruction-like content."""
+    return any(r.search(text) for r in _INJ_RE + _JB_RE)
 
 
 def check_output(answer: str, secrets: list[str]) -> tuple[str, str | None]:

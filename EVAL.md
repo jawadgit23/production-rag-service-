@@ -162,3 +162,77 @@ python -m evals.run_evaluation --judge --judge-check --ragas --ragas-limit 6 --c
 python -m evals.run_evaluation --judge-agreement evals/results/judge_human_labelling.csv   # after hand-labelling
 ```
 Raw per-question results (retrieved files and scores) are saved as JSON in `backend/evals/results/`.
+
+
+---
+
+<!-- # Agentic web search evaluation (Assignment 07)
+
+**Status: set up, not yet run.** The harness, golden questions and tests exist; the numbers below must come from a live run (`python -m evals.run_agent_eval`, real Groq + Tavily keys). Nothing here is estimated.
+
+## New golden questions (`backend/evals/golden_agent.json`)
+| Group | Count | Expected behaviour | Examples |
+|---|---|---|---|
+| docs | 5 | answer from the documents with `[S#]` citations, **no web search** | "What does HNSW stand for in the context of Qdrant?" |
+| web | 5 | the documents cannot answer, so the agent **searches** and answers from the results with `[W#]` URLs | "What is the latest stable release of Python?" |
+| neither | 2 | the agent checks the web, finds nothing usable, and says so (no invented facts or sources) | "What is the name of my pet cat?" |
+
+**Definitions.** *Routing accuracy* = share of questions where "did the agent call `web_search`?" matches the expectation (docs: no; web: yes; neither: yes, because the documents cannot answer, so the agent should check the web before giving up). *Outcome accuracy* = share where `answer_source` is as expected (documents / web (or both) / none). *Extra latency* = mean total latency of questions that searched minus those that did not. Web answers change over time, so they have no reference answer; they are checked for a label, cited URLs that were actually returned, and routing.
+
+## Results
+_(Run `python -m evals.run_agent_eval`, then paste `evals/results/latest_agent.md` here: routing accuracy overall and per group, outcome accuracy, mean latency with and without search, extra latency, mean web-search call time, token use.)_
+
+## Analysis of wrong decisions
+_(For each entry under "Wrong routing decisions" in the report, write: the question, what the agent did, and why. Likely causes to check: over-searching when a passage was on-topic but incomplete; skipping the search when a loosely related passage tempted the model to answer; the "neither" questions, where a model may reasonably decline to search for personal or future questions.)_
+
+## Limitations
+12 questions is a small sample; web results and therefore answers change over time; the model that decides is `openai/gpt-oss-20b`, a small model; one run only because of the daily token quota. -->
+
+# Agentic web search evaluation (Assignment 07)
+
+**Run:** 2026-12-05, one run, 12 questions (`python -m evals.run_agent_eval`). LLM `openai/gpt-oss-20b` through Groq tool calling, web search Tavily (basic depth, up to 5 results), embeddings `paraphrase-multilingual-MiniLM-L12-v2`. The model alone decides whether to call `web_search`. The full per-question report is saved in `backend/evals/results/latest_agent.md` and the raw run in `backend/evals/results/agent_*.json`.
+
+## New golden questions (`backend/evals/golden_agent.json`)
+| Group | Count | Expected behaviour |
+|---|---|---|
+| docs | 5 | answer from the documents with `[S#]` citations, no web search |
+| web | 5 | the documents cannot answer, so the agent searches and answers from the results with `[W#]` URLs |
+| neither | 2 | neither the documents nor the web can answer, so the agent says so |
+
+**Definitions (fixed before the run).** *Routing accuracy* = share of questions where "did the agent call `web_search`?" matches the expectation (docs: no; web: yes; neither: yes, because the documents cannot answer, so checking the web comes first). *Outcome accuracy* = share where the answer source is as expected (documents, web, or none). *Extra latency* = mean total latency of questions that searched minus those that did not.
+
+## Results
+| Group | Questions | Routing accuracy | Outcome accuracy |
+|---|---|---|---|
+| docs | 5 | 1.00 | 1.00 |
+| web | 5 | 1.00 | 1.00 |
+| neither | 2 | 0.50 | 1.00 |
+| **All** | **12** | **0.917 (11 of 12)** | **1.00 (12 of 12)** |
+
+- Unneeded searches on document questions: 0 of 5. Missed searches on web questions: 0 of 5.
+- All 5 web answers were labelled as coming from the web and cited at least one URL. Every cited URL was one that the search actually returned (web citations are validated separately from document citations).
+- Token use over the 12 questions: 18,697 prompt and 2,518 completion tokens.
+
+### Extra latency of a web search
+| Measure | Value |
+|---|---|
+| Mean total latency, questions that searched (6) | 13.1 s |
+| Mean total latency, questions that did not search (6) | 3.1 s |
+| Difference (extra latency) | about 10.0 s |
+| The Tavily call itself (mean of 6 searches) | 1.4 s (range 0.3 to 2.0 s) |
+
+The 10 s difference is inflated by the Groq free tier. The console log shows rate-limit waits (8,000 tokens per minute limit) of roughly 11 s, 17 s, 5 s and 19 s inside questions a09, a10, a11 and a12. A cleaner comparison uses only questions with no rate-limit wait: the document questions a01 to a05 averaged 2.6 s and the web questions a06 to a08 averaged 6.1 s, so **a web search adds about 3.5 s** in practice. It costs more than the 1.4 s search call because the web path makes two model calls (decide and call the tool, then write the answer) plus the search.
+
+## Analysis of the wrong decision
+**a11, "What is the name of my pet cat?" (neither): the agent did not search.** It answered "not found" without calling `web_search`, so under the strict definition above the routing counts as wrong. This is arguably a sensible decision: a private personal fact cannot be on the public web, and searching would only send the question to a third party. The other "neither" question (a12, lottery numbers for next Friday) did trigger a search, then correctly ended with "not found". A likely reason (not verified) is that the model treats questions that look like public or time-sensitive information as search candidates and personal questions as not searchable. With only 2 questions in this group, the 0.50 is not a stable estimate.
+
+**How to read the headline number.** If the intended rule for "neither" is "the agent may decline without searching", routing would be 12 of 12. The strict definition was chosen before the run, so 0.917 is the number reported; the alternative is mentioned only to be transparent.
+
+**No other wrong decisions.** The agent never searched when the documents could answer (including a04, the ReAct question that the earlier embedding-only retrieval missed), and it always searched for the 5 web questions.
+
+## What this evaluation does not show
+- **Answer correctness of the web answers has not been verified.** The harness checks routing, the label, and that cited URLs were returned by the search. The cited sources were mostly secondary sites rather than official ones (for example a LinkedIn post for the latest Python version, and third-party pages for FastAPI, React, Tavily and Qdrant). Manual check of each web answer against the official source: _(write the result here after checking a06 to a10)_.
+- A possible improvement, not implemented: prefer official domains (python.org, pypi.org, react.dev, the product documentation) in the search.
+
+## Limitations
+12 questions in total and only 2 in the "neither" group; a single run; web results change over time; latency includes free-tier rate-limit waits; the same small model (`gpt-oss-20b`) makes the decisions; the routing rule for "neither" is a judgement (see above).
