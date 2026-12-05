@@ -10,6 +10,17 @@ function Score({ value }) {
   )
 }
 
+const SOURCE_BADGE = {
+  documents: { label: 'From your documents', cls: 'bg-teal-soft text-teal-dark' },
+  web: { label: 'From the web', cls: 'bg-amber-soft text-ink' },
+  both: { label: 'Documents + web', cls: 'bg-teal-soft text-teal-dark' },
+  none: { label: 'Not found', cls: 'bg-line text-muted' },
+}
+
+function host(url) {
+  try { return new URL(url).hostname.replace(/^www\./, '') } catch { return url }
+}
+
 export default function AnswerCard({ item }) {
   const [open, setOpen] = useState(false)
   const { question, error, data } = item
@@ -24,6 +35,16 @@ export default function AnswerCard({ item }) {
         <p className="text-muted text-sm">Searching your documents…</p>
       ) : (
         <div className="bg-card border border-line rounded-lg p-5 space-y-4">
+          <div className="flex flex-wrap items-center gap-2 text-xs">
+            {data.answer_source && (
+              <span className={`rounded px-2 py-0.5 font-medium ${SOURCE_BADGE[data.answer_source].cls}`}>{SOURCE_BADGE[data.answer_source].label}</span>
+            )}
+            {data.tools_used?.length > 0 && (
+              <span className="text-muted" title="The model decides whether to call web_search">
+                tools: {data.tools_used.join(' → ')}{data.web_search_ms != null && ` (web search ${data.web_search_ms} ms)`}
+              </span>
+            )}
+          </div>
           <p className={`font-serif text-lg leading-relaxed whitespace-pre-wrap ${data.refused ? 'text-muted italic' : ''}`}>{data.answer}</p>
 
           {data.citations.length > 0 && (
@@ -38,6 +59,24 @@ export default function AnswerCard({ item }) {
                   </li>
                 ))}
               </ul>
+            </div>
+          )}
+
+          {data.web_sources?.length > 0 && (
+            <div className="rounded border border-amber bg-amber-soft/50 p-3">
+              <h3 className="text-sm font-semibold mb-1">Web sources <span className="font-normal text-muted">(from the internet, not your documents)</span></h3>
+              <ul className="space-y-2">
+                {data.web_sources.map((w) => (
+                  <li key={w.source_id} className="text-sm">
+                    <span className="font-mono bg-amber-soft text-ink rounded px-1.5 mr-2">{w.source_id}</span>
+                    <a href={w.url} target="_blank" rel="noopener noreferrer" className="text-teal underline font-medium">{w.title}</a>
+                    <span className="text-muted"> · {host(w.url)}</span>
+                    {w.cited && <span className="ml-2 text-xs bg-teal-soft text-teal-dark rounded px-1.5 py-0.5">cited</span>}
+                    <p className="text-muted text-xs mt-0.5">{w.snippet}</p>
+                  </li>
+                ))}
+              </ul>
+              {data.web_results_filtered > 0 && <p className="text-xs text-muted mt-2">{data.web_results_filtered} result(s) were removed because they contained instruction-like text.</p>}
             </div>
           )}
 

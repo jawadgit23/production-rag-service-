@@ -175,3 +175,23 @@ def test_plain_parentheses_without_source_are_untouched():
 def test_refusal_keeps_raw_model_text_for_diagnosis():
     a = run(generate_answer(StubLLM("Paris is the capital."), "q", [hit(0)], []))
     assert a.reason == "no_valid_citation" and a.raw == "Paris is the capital."
+
+
+def test_jwt_secret_is_never_a_hardcoded_default():
+    from app.config import Settings
+    a, b = Settings(_env_file=None), Settings(_env_file=None)
+    assert a.jwt_secret and len(a.jwt_secret.get_secret_value()) >= 32
+    assert a.jwt_secret.get_secret_value() != b.jwt_secret.get_secret_value()      # random per instance
+    assert "dev-only" not in a.jwt_secret.get_secret_value()
+    # a placeholder from .env.example is also replaced in development
+    assert Settings(_env_file=None, jwt_secret="change-me").jwt_secret.get_secret_value() != "change-me"
+
+
+def test_production_refuses_missing_or_placeholder_jwt_secret():
+    from pydantic import ValidationError
+    from app.config import Settings
+    for bad in (None, "change-me", "short"):
+        with pytest.raises(ValidationError):
+            Settings(_env_file=None, environment="production", jwt_secret=bad)
+    ok = Settings(_env_file=None, environment="production", jwt_secret="x" * 40)
+    assert ok.jwt_secret.get_secret_value() == "x" * 40

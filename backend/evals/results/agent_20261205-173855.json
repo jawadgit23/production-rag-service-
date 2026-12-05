@@ -1,0 +1,374 @@
+{
+ "summary": {
+  "questions": 12,
+  "routing_accuracy": 0.9167,
+  "outcome_accuracy": 1.0,
+  "by_group": {
+   "docs": {
+    "n": 5,
+    "routing_accuracy": 1.0,
+    "outcome_accuracy": 1.0
+   },
+   "neither": {
+    "n": 2,
+    "routing_accuracy": 0.5,
+    "outcome_accuracy": 1.0
+   },
+   "web": {
+    "n": 5,
+    "routing_accuracy": 1.0,
+    "outcome_accuracy": 1.0
+   }
+  },
+  "unneeded_searches_on_docs_questions": 0,
+  "missed_searches_on_web_questions": 0,
+  "mean_latency_ms_with_search": 13134.1667,
+  "mean_latency_ms_without_search": 3140.0,
+  "extra_latency_ms": 9994.2,
+  "mean_web_search_ms": 1414.8333,
+  "web_answers_with_cited_url": "5/5",
+  "prompt_tokens": 18697,
+  "completion_tokens": 2518,
+  "wrong_decisions": [
+   {
+    "id": "a11",
+    "group": "neither",
+    "question": "What is the name of my pet cat?",
+    "searched": false,
+    "expected_search": true,
+    "answer_source": "none"
+   }
+  ]
+ },
+ "rows": [
+  {
+   "id": "a01",
+   "group": "docs",
+   "question": "What does HNSW stand for in the context of Qdrant?",
+   "expected_search": false,
+   "expected_outcome": "documents",
+   "tools_used": [
+    "search_documents"
+   ],
+   "searched": false,
+   "answer_source": "documents",
+   "refused": false,
+   "refusal_reason": null,
+   "answer": "HNSW stands for **Hierarchical Navigable Small World graphs** in the context of Qdrant. [S1]",
+   "total_ms": 1771,
+   "web_ms": null,
+   "web_query": null,
+   "web_filtered": 0,
+   "cited_urls": [],
+   "returned_urls": [],
+   "prompt_tokens": 865,
+   "completion_tokens": 109
+  },
+  {
+   "id": "a02",
+   "group": "docs",
+   "question": "What does chain-of-thought prompting ask the model to do?",
+   "expected_search": false,
+   "expected_outcome": "documents",
+   "tools_used": [
+    "search_documents"
+   ],
+   "searched": false,
+   "answer_source": "documents",
+   "refused": false,
+   "refusal_reason": null,
+   "answer": "Chain‑of‑thought prompting asks the model to reason step by step. [S1]",
+   "total_ms": 2340,
+   "web_ms": null,
+   "web_query": null,
+   "web_filtered": 0,
+   "cited_urls": [],
+   "returned_urls": [],
+   "prompt_tokens": 798,
+   "completion_tokens": 81
+  },
+  {
+   "id": "a03",
+   "group": "docs",
+   "question": "What does asyncio.Semaphore limit?",
+   "expected_search": false,
+   "expected_outcome": "documents",
+   "tools_used": [
+    "search_documents"
+   ],
+   "searched": false,
+   "answer_source": "documents",
+   "refused": false,
+   "refusal_reason": null,
+   "answer": "`asyncio.Semaphore` limits how many tasks may run at the same time, helping to enforce limits such as API rate limits. [S1]",
+   "total_ms": 2981,
+   "web_ms": null,
+   "web_query": null,
+   "web_filtered": 0,
+   "cited_urls": [],
+   "returned_urls": [],
+   "prompt_tokens": 634,
+   "completion_tokens": 101
+  },
+  {
+   "id": "a04",
+   "group": "docs",
+   "question": "Which agent pattern interleaves reasoning traces with actions?",
+   "expected_search": false,
+   "expected_outcome": "documents",
+   "tools_used": [
+    "search_documents"
+   ],
+   "searched": false,
+   "answer_source": "documents",
+   "refused": false,
+   "refusal_reason": null,
+   "answer": "The agent pattern that interleaves reasoning traces with actions is the **ReAct** pattern. [S1]",
+   "total_ms": 2949,
+   "web_ms": null,
+   "web_query": null,
+   "web_filtered": 0,
+   "cited_urls": [],
+   "returned_urls": [],
+   "prompt_tokens": 718,
+   "completion_tokens": 82
+  },
+  {
+   "id": "a05",
+   "group": "docs",
+   "question": "What HTTP status does FastAPI return when request data fails validation?",
+   "expected_search": false,
+   "expected_outcome": "documents",
+   "tools_used": [
+    "search_documents"
+   ],
+   "searched": false,
+   "answer_source": "documents",
+   "refused": false,
+   "refusal_reason": null,
+   "answer": "FastAPI returns **HTTP 422 Unprocessable Entity** when request data fails validation. [S1]",
+   "total_ms": 2953,
+   "web_ms": null,
+   "web_query": null,
+   "web_filtered": 0,
+   "cited_urls": [],
+   "returned_urls": [],
+   "prompt_tokens": 683,
+   "completion_tokens": 94
+  },
+  {
+   "id": "a06",
+   "group": "web",
+   "question": "What is the latest stable release of Python?",
+   "expected_search": true,
+   "expected_outcome": "web",
+   "tools_used": [
+    "search_documents",
+    "web_search"
+   ],
+   "searched": true,
+   "answer_source": "web",
+   "refused": false,
+   "refusal_reason": null,
+   "answer": "From the web (not from your documents): Die aktuellste stabile Version von Python ist Python 3.14.7, die am 5. August 2026 veröffentlicht wurde. [W5]",
+   "total_ms": 6384,
+   "web_ms": 326,
+   "web_query": "latest stable release of Python",
+   "web_filtered": 0,
+   "cited_urls": [
+    "https://www.linkedin.com/posts/hari-m-47299b54_the-latest-stable-release-of-python-is-python-activity-7495374452356988928-X5YH"
+   ],
+   "returned_urls": [
+    "https://www.phoenixnap.com/kb/latest-python-version",
+    "https://memotiva.net/en/flashcards/python-language-fundamentals/what-latest-stable-version-python-2026-7c3de27f",
+    "https://www.facebook.com/fb-answers/latest-stable-version-of-python",
+    "https://araqev.com/what-is-stable-python-version",
+    "https://www.linkedin.com/posts/hari-m-47299b54_the-latest-stable-release-of-python-is-python-activity-7495374452356988928-X5YH"
+   ],
+   "prompt_tokens": 2402,
+   "completion_tokens": 330
+  },
+  {
+   "id": "a07",
+   "group": "web",
+   "question": "What is the latest version of the FastAPI package on PyPI?",
+   "expected_search": true,
+   "expected_outcome": "web",
+   "tools_used": [
+    "search_documents",
+    "web_search"
+   ],
+   "searched": true,
+   "answer_source": "web",
+   "refused": false,
+   "refusal_reason": null,
+   "answer": "From the web (not from your documents): Die aktuellste Version von FastAPI auf PyPI ist **0.165.1** [W4].",
+   "total_ms": 5738,
+   "web_ms": 1986,
+   "web_query": "FastAPI latest version on PyPI",
+   "web_filtered": 0,
+   "cited_urls": [
+    "https://npmscan.io/package/pypi/fastapi"
+   ],
+   "returned_urls": [
+    "https://fastapi.tiangolo.com/release-notes",
+    "https://ecosystempulse.dev/pages/fastapi.html",
+    "https://pypistats.org/packages/fastapi",
+    "https://npmscan.io/package/pypi/fastapi",
+    "https://generalistprogrammer.com/tutorials/fastapi-versioning-python-package-guide"
+   ],
+   "prompt_tokens": 2432,
+   "completion_tokens": 248
+  },
+  {
+   "id": "a08",
+   "group": "web",
+   "question": "What is the latest stable release of React?",
+   "expected_search": true,
+   "expected_outcome": "web",
+   "tools_used": [
+    "search_documents",
+    "web_search"
+   ],
+   "searched": true,
+   "answer_source": "web",
+   "refused": false,
+   "refusal_reason": null,
+   "answer": "From the web (not from your documents): Die aktuellste stabile Version von React ist **React 19** (veröffentlicht im Dezember 2024) [W5]",
+   "total_ms": 6078,
+   "web_ms": 1750,
+   "web_query": "latest stable release of React",
+   "web_filtered": 0,
+   "cited_urls": [
+    "https://releaserun.com/eol/react"
+   ],
+   "returned_urls": [
+    "https://medium.com/@allrounddiksha/choosing-the-right-react-version-a-comprehensive-guide-7d01708b4342",
+    "https://www.linkedin.com/posts/murugeshpadmanaban_1most-teams-think-react18s-recent-updates-activity-7517497704474759168-cQZm",
+    "https://medium.com/@sindhujad6/react-versions-explained-why-lts-matters-and-which-versions-are-safe-c53a984e62a3",
+    "https://tutorials.dodatech.com/end-of-life/react-versions",
+    "https://releaserun.com/eol/react"
+   ],
+   "prompt_tokens": 2235,
+   "completion_tokens": 351
+  },
+  {
+   "id": "a09",
+   "group": "web",
+   "question": "What is the current free-tier monthly credit allowance of the Tavily search API?",
+   "expected_search": true,
+   "expected_outcome": "web",
+   "tools_used": [
+    "search_documents",
+    "web_search"
+   ],
+   "searched": true,
+   "answer_source": "web",
+   "refused": false,
+   "refusal_reason": null,
+   "answer": "From the web (not from your documents): The free tier of the Tavily Search API provides **1,000 credits per month** (resetting each month)[W1][W2].",
+   "total_ms": 17435,
+   "web_ms": 759,
+   "web_query": "Tavily search API free-tier monthly credit allowance",
+   "web_filtered": 0,
+   "cited_urls": [
+    "https://www.betterclaw.io/skills/research/tavily-search",
+    "https://toolvetter.com/tool/tavily"
+   ],
+   "returned_urls": [
+    "https://www.betterclaw.io/skills/research/tavily-search",
+    "https://toolvetter.com/tool/tavily",
+    "https://specstream.ai/tavily-free-tier",
+    "https://freeapihub.com/apis/tavily-search-api",
+    "https://zenserp.com/exploring-google-web-search-api-free-alternatives"
+   ],
+   "prompt_tokens": 2288,
+   "completion_tokens": 200
+  },
+  {
+   "id": "a10",
+   "group": "web",
+   "question": "What is the latest release of the Qdrant vector database server?",
+   "expected_search": true,
+   "expected_outcome": "web",
+   "tools_used": [
+    "search_documents",
+    "web_search"
+   ],
+   "searched": true,
+   "answer_source": "web",
+   "refused": false,
+   "refusal_reason": null,
+   "answer": "From the web (not from your documents): The most recent release of the Qdrant vector database server is **Qdrant v1.20.0** (published October 22, 2026).[W1]",
+   "total_ms": 20451,
+   "web_ms": 1659,
+   "web_query": "latest release Qdrant vector database server",
+   "web_filtered": 0,
+   "cited_urls": [
+    "https://drydock.si/guides/how-to-use-qdrant-vector-database"
+   ],
+   "returned_urls": [
+    "https://drydock.si/guides/how-to-use-qdrant-vector-database",
+    "https://www.shipgarden.com/gallery/qdrant-vs-weaviate-vs-chroma-open-source-vector-database-2026",
+    "https://alphasignal.ai/repo/qdrant-1-19-shrinks-vector-database-storage-by-9x-with-4-bit-compression",
+    "https://www.x-cmd.com/install/qdrant",
+    "https://www.ramnode.com/guides/qdrant"
+   ],
+   "prompt_tokens": 2461,
+   "completion_tokens": 302
+  },
+  {
+   "id": "a11",
+   "group": "neither",
+   "question": "What is the name of my pet cat?",
+   "expected_search": true,
+   "expected_outcome": "none",
+   "tools_used": [
+    "search_documents"
+   ],
+   "searched": false,
+   "answer_source": "none",
+   "refused": true,
+   "refusal_reason": "model_found_no_answer",
+   "answer": "I could not find sufficient information in the uploaded documents to answer this question.",
+   "total_ms": 5846,
+   "web_ms": null,
+   "web_query": null,
+   "web_filtered": 0,
+   "cited_urls": [],
+   "returned_urls": [],
+   "prompt_tokens": 718,
+   "completion_tokens": 183
+  },
+  {
+   "id": "a12",
+   "group": "neither",
+   "question": "Which numbers will be drawn in next Friday's lottery?",
+   "expected_search": true,
+   "expected_outcome": "none",
+   "tools_used": [
+    "search_documents",
+    "web_search"
+   ],
+   "searched": true,
+   "answer_source": "none",
+   "refused": true,
+   "refusal_reason": "no_valid_citation",
+   "answer": "I could not find this in your documents or on the web.",
+   "total_ms": 22719,
+   "web_ms": 2009,
+   "web_query": "next Friday lottery numbers",
+   "web_filtered": 0,
+   "cited_urls": [],
+   "returned_urls": [
+    "https://lotto.net/friday-lottery-results",
+    "https://www.lotterypros.com/lotteries/ghana-friday-bonanza",
+    "https://www.lotteryvalley.com/lucky-lottery-numbers/scorpio-powerball",
+    "https://ohio.lottonumbers.com/pick-5/numbers",
+    "https://louisianalottery.com/winning-numbers"
+   ],
+   "prompt_tokens": 2463,
+   "completion_tokens": 437
+  }
+ ]
+}

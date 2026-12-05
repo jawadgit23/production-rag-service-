@@ -52,3 +52,19 @@ Notebooks first (pipeline steps), then 64 pytest tests: unit (extraction, chunki
 
 ## Known limitations
 OCR not implemented; similarity scores are not confidence; no hybrid search/reranking yet; in-memory rate limiter and metrics are single-process; RAGAS and Langfuse are integrated but have only been smoke-tested with stand-in models; real runs need your keys. The built-in `/api/metrics` provides p50/p95, error rate, tokens and cost without Langfuse.
+
+## Web search tool choice and why the LLM decides (Assignment 07)
+**Tool: Tavily Search API.** A plain HTTPS call that returns `title`, `url` and `content` per result, with a free tier. We call it ourselves as a *function tool*, so we control exactly what the model sees and what the UI shows.
+- *Rejected: Groq's built-in `browser_search`.* It works with `gpt-oss` models and needs no extra key, but it runs on Groq's side: we could not filter injected instructions out of pages before the model reads them, and the shape of the returned URLs (needed for a separate, clickable web-source list) was not something we could verify or control.
+- *Rejected: scraping a search engine page.* Fragile and may violate terms of service.
+- *Trade-offs:* an extra API key and credit quota; added latency (measured in EVAL.md); the search query leaves the system, so it is capped at 200 characters and the prompt asks for a short, focused query.
+
+**Why the LLM decides, not a rule.** Whether the documents are "enough" is a reading-comprehension judgement: a passage can be on-topic and similar (high score) yet not contain the answer, or contain the answer with a low embedding score (as with "Week 1" vs "Week 11"). A similarity threshold, keyword list or `if` cannot tell those apart, and the assignment forbids them. So the model receives the question, the top passages from the user's documents (always shown, scores only as a rough hint) and one tool, `web_search`. It either answers from the passages or calls the tool.
+
+**What is fixed by code (and why it is not the decision).** Document retrieval always runs first; at most one web search is allowed per question (the tool is withdrawn after use, which bounds cost and latency); answers are validated afterwards. None of these decides *whether the web is needed*.
+
+**Keeping sources separate.** Document citations (`[S#]`) and web citations (`[W#]`) are validated independently against what was actually retrieved/returned, live in different response fields (`citations` vs `web_sources`) and different UI panels, and a web answer is prefixed "From the web (not from your documents)". An answer with no valid citation is refused.
+
+**Web content is data only.** Results are delimited and marked untrusted in the prompt; HTML is stripped; non-`http(s)` URLs are dropped; results containing instruction-like text are removed before the model sees them (and counted in `web_results_filtered`). Guardrails on the question itself still run first.
+
+**Known limits.** The model can still over-search or under-search; this is measured as routing accuracy in EVAL.md. Tavily snippets are short, so detailed answers may be thin. Only the Groq provider is wired for tool calling.

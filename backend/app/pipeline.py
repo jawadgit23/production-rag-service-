@@ -38,8 +38,11 @@ class QAState(TypedDict, total=False):
     refusal_reason: str
 
 
-def build_qa_graph(settings: Settings, db: Database, retriever: Retriever, llm: LLMProvider):
-    """Compile the QA graph (called once at startup)."""
+def make_scope_node(settings: Settings, db: Database):
+    """Input guardrails + ownership check; decides which documents may be searched.
+
+    Shared by the plain QA graph and the web-search agent graph.
+    """
 
     async def validate_and_scope(state: QAState) -> dict[str, Any]:
         """Input guardrails + ownership check; decide which documents may be searched."""
@@ -54,6 +57,14 @@ def build_qa_graph(settings: Settings, db: Database, retriever: Retriever, llm: 
                 raise NotFound(f"Document not found: {missing[0]}")
             ready &= set(wanted)
         return {"question": question, "ready_ids": sorted(ready)}
+
+    return validate_and_scope
+
+
+def build_qa_graph(settings: Settings, db: Database, retriever: Retriever, llm: LLMProvider):
+    """Compile the QA graph (called once at startup)."""
+
+    validate_and_scope = make_scope_node(settings, db)
 
     def after_scope(state: QAState) -> str:
         return "retrieve" if state["ready_ids"] else "no_documents"

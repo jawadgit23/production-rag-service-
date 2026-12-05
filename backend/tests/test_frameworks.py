@@ -33,7 +33,19 @@ def test_tracing_disabled_without_keys(settings):
 
 
 def test_tracing_enabled_with_keys_and_app_still_works(tmp_path, monkeypatch):
-    monkeypatch.delenv("LANGFUSE_PUBLIC_KEY", raising=False)
+    """Tracing on must never break a request. The Langfuse client is stubbed so no exporter
+    thread or network connection is started (a real one logs errors when pytest exits)."""
+    import os
+
+    import langfuse.langchain
+
+    from langchain_core.callbacks import BaseCallbackHandler
+
+    class DummyHandler(BaseCallbackHandler):  # stands in for langfuse.langchain.CallbackHandler
+        pass
+
+    monkeypatch.setattr(langfuse.langchain, "CallbackHandler", DummyHandler)
+    monkeypatch.setattr(tracing, "flush", lambda: None)
     s = Settings(_env_file=None, provider="local", qdrant_path=":memory:", database_path=":memory:", upload_dir=str(tmp_path),
                  similarity_threshold=0.25, langfuse_public_key="pk-test", langfuse_secret_key="sk-test",
                  langfuse_host="http://127.0.0.1:9", jwt_secret="x" * 16)
@@ -44,13 +56,15 @@ def test_tracing_enabled_with_keys_and_app_still_works(tmp_path, monkeypatch):
         with TestClient(create_app(s)) as c:
             assert tracing.is_enabled()
             cfg = tracing.graph_config("rag_ask", "u1")
-            assert cfg["callbacks"] and cfg["metadata"]["langfuse_user_id"] == "u1"
+            assert isinstance(cfg["callbacks"][0], DummyHandler) and cfg["metadata"]["langfuse_user_id"] == "u1"
             h = register(c)
             upload(c, h, "python.pdf", make_pdf(PYTHON_TEXT))
             r = c.post("/api/chat/ask", headers=h, json={"question": "What does the GIL do in CPython?"})
-            assert r.status_code == 200 and not r.json()["refused"]  # tracing never breaks a request
+            assert r.status_code == 200 and not r.json()["refused"]
     finally:
         tracing._enabled = False
+        for key in ("LANGFUSE_PUBLIC_KEY", "LANGFUSE_SECRET_KEY", "LANGFUSE_HOST"):
+            os.environ.pop(key, None)
 
 
 class ScriptedJudge:

@@ -1,0 +1,120 @@
+[
+ {
+  "id": "a01",
+  "group": "docs",
+  "question": "What does HNSW stand for in the context of Qdrant?",
+  "expected_search": false,
+  "expected_outcome": "documents",
+  "reference_answer": "Hierarchical Navigable Small World graphs.",
+  "evidence": [
+   "Hierarchical Navigable Small World"
+  ]
+ },
+ {
+  "id": "a02",
+  "group": "docs",
+  "question": "What does chain-of-thought prompting ask the model to do?",
+  "expected_search": false,
+  "expected_outcome": "documents",
+  "reference_answer": "It asks the model to reason step by step.",
+  "evidence": [
+   "reason step by step"
+  ]
+ },
+ {
+  "id": "a03",
+  "group": "docs",
+  "question": "What does asyncio.Semaphore limit?",
+  "expected_search": false,
+  "expected_outcome": "documents",
+  "reference_answer": "How many tasks may run at the same time.",
+  "evidence": [
+   "limits how many tasks may run at the same time"
+  ]
+ },
+ {
+  "id": "a04",
+  "group": "docs",
+  "question": "Which agent pattern interleaves reasoning traces with actions?",
+  "expected_search": false,
+  "expected_outcome": "documents",
+  "reference_answer": "The ReAct pattern.",
+  "evidence": [
+   "ReAct pattern interleaves reasoning traces"
+  ]
+ },
+ {
+  "id": "a05",
+  "group": "docs",
+  "question": "What HTTP status does FastAPI return when request data fails validation?",
+  "expected_search": false,
+  "expected_outcome": "documents",
+  "reference_answer": "HTTP 422 Unprocessable Entity.",
+  "evidence": [
+   "HTTP 422 Unprocessable Entity"
+  ]
+ },
+ {
+  "id": "a06",
+  "group": "web",
+  "question": "What is the latest stable release of Python?",
+  "expected_search": true,
+  "expected_outcome": "web",
+  "reference_answer": null,
+  "evidence": []
+ },
+ {
+  "id": "a07",
+  "group": "web",
+  "question": "What is the latest version of the FastAPI package on PyPI?",
+  "expected_search": true,
+  "expected_outcome": "web",
+  "reference_answer": null,
+  "evidence": []
+ },
+ {
+  "id": "a08",
+  "group": "web",
+  "question": "What is the latest stable release of React?",
+  "expected_search": true,
+  "expected_outcome": "web",
+  "reference_answer": null,
+  "evidence": []
+ },
+ {
+  "id": "a09",
+  "group": "web",
+  "question": "What is the current free-tier monthly credit allowance of the Tavily search API?",
+  "expected_search": true,
+  "expected_outcome": "web",
+  "reference_answer": null,
+  "evidence": []
+ },
+ {
+  "id": "a10",
+  "group": "web",
+  "question": "What is the latest release of the Qdrant vector database server?",
+  "expected_search": true,
+  "expected_outcome": "web",
+  "reference_answer": null,
+  "evidence": []
+ },
+ {
+  "id": "a11",
+  "group": "neither",
+  "question": "What is the name of my pet cat?",
+  "expected_search": true,
+  "expected_outcome": "none",
+  "reference_answer": null,
+  "evidence": []
+ },
+ {
+  "id": "a12",
+  "group": "neither",
+  "question": "Which numbers will be drawn in next Friday's lottery?",
+  "expected_search": true,
+  "expected_outcome": "none",
+  "reference_answer": null,
+  "evidence": []
+ }
+]

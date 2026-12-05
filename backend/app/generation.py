@@ -28,6 +28,24 @@ Rules:
 
 
 @dataclass
+class ToolCall:
+    id: str
+    name: str
+    arguments: dict
+
+
+@dataclass
+class ChatTurn:
+    """One model turn in a tool-calling conversation."""
+
+    content: str
+    tool_calls: list[ToolCall]
+    message: dict  # the raw assistant message, to append to the history
+    prompt_tokens: int = 0
+    completion_tokens: int = 0
+
+
+@dataclass
 class LLMResult:
     text: str
     prompt_tokens: int = 0
@@ -133,14 +151,17 @@ class GroqLLM:
         self._throttle = AsyncThrottle(settings.llm_requests_per_minute)
 
     @tracing.traced_generation("groq-generate")
-    async def generate(self, system: str, prompt: str) -> LLMResult:
-        async def call() -> LLMResult:
-            resp = await self._client.post("/chat/completions", json={
-                "model": self._s.groq_llm_model,
-                "messages": [{"role": "system", "content": system}, {"role": "user", "content": prompt}],
-                "temperature": self._s.llm_temperature,
-                "max_tokens": self._s.llm_max_output_tokens,
-            })
+    async def _complete(self, messages: list[dict], tools: list[dict] | None = None) -> dict:
+        """POST one chat completion (throttled, retried); returns the parsed JSON body."""
+        payload: dict = {
+            "model": self._s.groq_llm_model, "messages": messages,
+            "temperature": self._s.llm_temperature, "max_tokens": self._s.llm_max_output_tokens,
+        }
+        if tools:
+            payload["tools"], payload["tool_choice"] = tools, "auto"
+
+        async def call() -> dict:
+            resp = await self._client.post("/chat/completions", json=payload)
             if resp.status_code >= 400:
                 retry_after = resp.headers.get("retry-after")
                 hint = f" retry in {retry_after}s" if retry_after else ""
@@ -152,18 +173,42 @@ class GroqLLM:
                 if resp.status_code in (400, 401, 403):
                     raise FatalProviderError(f"Groq rejected the request (HTTP {resp.status_code}). Check GROQ_API_KEY and GROQ_LLM_MODEL.")
                 raise RuntimeError(f"HTTP {resp.status_code}: {resp.text[:300]}{hint}")
-            data = resp.json()
-            usage = data.get("usage") or {}
-            text = (data["choices"][0]["message"].get("content") or "")
-            return LLMResult(text, usage.get("prompt_tokens", 0), usage.get("completion_tokens", 0))
+            return resp.json()
 
         await self._throttle.wait()
-        result = await call_with_retries(
+        data = await call_with_retries(
             call, what="Language model", timeout=self._s.external_timeout_seconds,
             retries=self._s.external_max_retries, patience=self._s.rate_limit_patience_seconds,
         )
-        tracing.update_generation(self._s.groq_llm_model, result.prompt_tokens, result.completion_tokens)
-        return result
+        usage = data.get("usage") or {}
+        tracing.update_generation(self._s.groq_llm_model, usage.get("prompt_tokens", 0), usage.get("completion_tokens", 0))
+        return data
+
+    async def generate(self, system: str, prompt: str) -> LLMResult:
+        data = await self._complete([{"role": "system", "content": system}, {"role": "user", "content": prompt}])
+        usage = data.get("usage") or {}
+        text = data["choices"][0]["message"].get("content") or ""
+        return LLMResult(text, usage.get("prompt_tokens", 0), usage.get("completion_tokens", 0))
+
+    async def chat(self, messages: list[dict], tools: list[dict] | None = None) -> ChatTurn:
+        """One turn of a tool-calling conversation: the model may answer or request tool calls."""
+        import json
+
+        data = await self._complete(messages, tools)
+        msg = data["choices"][0]["message"]
+        calls: list[ToolCall] = []
+        for tc in msg.get("tool_calls") or []:
+            fn = tc.get("function") or {}
+            try:
+                args = json.loads(fn.get("arguments") or "{}")
+            except json.JSONDecodeError:
+                args = {}
+            calls.append(ToolCall(tc.get("id", ""), fn.get("name", ""), args if isinstance(args, dict) else {}))
+        usage = data.get("usage") or {}
+        assistant = {"role": "assistant", "content": msg.get("content")}
+        if msg.get("tool_calls"):
+            assistant["tool_calls"] = msg["tool_calls"]
+        return ChatTurn(msg.get("content") or "", calls, assistant, usage.get("prompt_tokens", 0), usage.get("completion_tokens", 0))
 
 
 def build_llm(settings: Settings) -> LLMProvider:

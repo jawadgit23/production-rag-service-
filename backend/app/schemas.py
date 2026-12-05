@@ -93,6 +93,16 @@ class RetrievedChunk(BaseModel):
     used_for_answer: bool = Field(False, description="True if this passage was sent to the language model.")
 
 
+class WebSource(BaseModel):
+    """A web search result. Always separate from document citations."""
+
+    source_id: str = Field(description="W1, W2, ... (documents use S1, S2, ...)")
+    title: str
+    url: str
+    snippet: str
+    cited: bool = Field(False, description="True if the answer cites this result.")
+
+
 class Usage(BaseModel):
     prompt_tokens: int = 0
     completion_tokens: int = 0
@@ -109,6 +119,12 @@ class AskResponse(BaseModel):
     latency_ms: int
     usage: Usage
     request_id: str
+    answer_source: Literal["documents", "web", "both", "none"] = Field(
+        "none", description="Where the answer comes from: your documents, the web, both, or nowhere (refused).")
+    tools_used: list[str] = Field(default_factory=list, description="Tools the agent used, in order (the LLM decides about web_search).")
+    web_sources: list[WebSource] = Field(default_factory=list, description="Web results (never mixed into `citations`).")
+    web_search_ms: int | None = Field(None, description="Time spent in the web search call, if one was made.")
+    web_results_filtered: int = Field(0, description="Web results dropped because they contained instruction-like text.")
     model_config = ConfigDict(
         json_schema_extra={
             "example": {
